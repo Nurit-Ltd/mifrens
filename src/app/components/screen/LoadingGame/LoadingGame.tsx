@@ -1,0 +1,68 @@
+"use client";
+import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import loadingImage from "../../../../assets/loading-bg.svg";
+import PlayNowModal from "./PlayNowModal";
+
+const LoadingGame = () => {
+  const [loading, setLoading] = useState(true);
+  const [progress, setProgress] = useState(0);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setProgress((prev) => {
+        if (prev >= 100) {
+          clearInterval(interval);
+          setLoading(false);
+          return 100;
+        }
+        return prev + 1;
+      });
+    }, 50);
+  }, []);
+  const openModal = () => setIsModalOpen(true);
+  const closeModal = () => setIsModalOpen(false);
+  return (
+    <div className="relative flex flex-col items-center justify-center min-h-screen">
+      {/* Background Image */}
+      <div className="relative">
+        <Image
+          src={loadingImage}
+          alt="Loading Background"
+          className="w-[812px] h-[375px]"
+        />
+        {/* Loading Progress Bar */}
+        {loading && (
+          <div className="absolute top-[352px] left-1/2 transform -translate-x-1/2 w-[602px] h-[9.6px] bg-grayLoad rounded-sm overflow-hidden flex items-center">
+            <div
+              className="h-[7.29px] loading-bg transition-all duration-100"
+              style={{ width: `${progress}%` }}
+            ></div>
+          </div>
+        )}
+        {!loading && (
+          <div>
+            <button
+              onClick={openModal}
+              className="absolute top-[282px] left-1/2 transform -translate-x-1/2 p-2.5 rounded h-8 play-button flex items-center justify-center font-semibold text-darkBlue"
+            >
+              Play Now
+            </button>
+            <Link
+              href="#"
+              className="absolute top-[340px] left-1/2 transform -translate-x-1/2 font-medium text-[13px] tracking-[-1%] text-center text-[#CFDF14] underline"
+            >
+              Learn More
+            </Link>
+          </div>
+        )}
+      </div>
+      {/* Modal */}
+      {isModalOpen && <PlayNowModal closeModal={closeModal} />}
+    </div>
+  );
+};
+
+export default LoadingGame;

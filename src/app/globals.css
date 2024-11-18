@@ -1,27 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+* {
+  margin: 0;
+  padding: 0;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
-
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  max-width: 812px;
+  margin: 0 auto;
+  position: relative;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+.loading-bg {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #c4d030 100%);
+}
+.play-button {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%);
+  box-shadow: 0px 1px 0px 0px #eaf46b inset;
+  box-shadow: 0px 1px 0px 0px #fbf86b inset;
+}
+.frame-shape {
+  border: 0.5px solid;
+  border-image-source: linear-gradient(
+    111.93deg,
+    rgba(255, 255, 255, 0.3) 10.34%,
+    rgba(255, 255, 255, 0) 50.73%,
+    rgba(255, 255, 255, 0.3) 85.83%
+  );
+  backdrop-filter: blur(16.700000762939453px);
+}
+.story-shapes {
+  border: 1px solid;
+  border-image-source: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 6.5%,
+    rgba(255, 255, 255, 0.6) 53.5%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  backdrop-filter: blur(16.700000762939453px);
+  background: linear-gradient(
+    266.67deg,
+    rgba(196, 208, 48, 0) 12.25%,
+    rgba(196, 208, 48, 0.075) 48.15%,
+    rgba(196, 208, 48, 0) 84.77%
+  );
+}
+.next-button {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #87901d 100%);
+  box-shadow: 0px 1px 0px 0px #eaf46b inset;
+  box-shadow: 0px 1px 0px 0px #fbf86b inset;
 }
