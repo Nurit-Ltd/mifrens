@@ -71,7 +71,7 @@ body {
 .coin-nav {
   backdrop-filter: blur(16.700000762939453px);
 }
-.active-nav {
+.active-bg-tab {
   background: linear-gradient(
       0deg,
       rgba(41, 53, 87, 0.5),
