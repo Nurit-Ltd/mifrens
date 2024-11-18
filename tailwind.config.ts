@@ -16,6 +16,9 @@ const config: Config = {
         "gradient-active-tab":
           "linear-gradient(99.47deg, rgba(255, 255, 255, 0.2) 10.17%, rgba(255, 255, 255, 0) 40.66%, #C9D15E 67.15%)",
       },
+      borderWidth: {
+        "0.5": "0.5px",
+      },
     },
   },
   plugins: [
@@ -26,6 +29,13 @@ const config: Config = {
           "border-image-source":
             "linear-gradient(99.47deg, rgba(255, 255, 255, 0.2) 10.17%, rgba(255, 255, 255, 0) 40.66%, #C9D15E 67.15%)",
           "border-image-slice": "1",
+        },
+        ".border-gradient-custom": {
+          border: "0.5px solid",
+          "border-image-source":
+            "linear-gradient(111.93deg, rgba(255, 255, 255, 0.3) 10.34%, rgba(255, 255, 255, 0) 50.73%, rgba(255, 255, 255, 0.3) 85.83%)",
+          "border-image-slice": "1",
+          borderRadius: "2px",
         },
       });
     },
