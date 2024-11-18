@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import characterOne from "../../../assets/character-select/characters-one.svg";
 import characterTwo from "../../../assets/character-select/characters-two.svg";
@@ -76,6 +77,14 @@ const TonPage = () => {
         >
           ChaTwo
         </button>
+      </div>
+      <div className="absolute bottom-6 right-7">
+        <Link
+          href={"./sol"}
+          className="w-[116px] h-8 next-button-character rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"
+        >
+          Next
+        </Link>
       </div>
     </div>
   );

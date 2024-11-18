@@ -21,7 +21,7 @@ export default function CharacterLayout({
       <body className="flex flex-col items-center justify-center min-h-screen">
         <div className="w-[812px] h-[375px] bg-[url('/bg-character-select.svg')] bg-[#081626] text-white">
           <CharacterSelectNav />
-          <div className="flex gap-2">
+          <div className="w-full h-[335px] flex gap-2 overflow-hidden">
             <div className="pt-9 pl-6 flex flex-col gap-2">
               {characterNavData.map((link) => (
                 <Link
@@ -38,7 +38,7 @@ export default function CharacterLayout({
                 </Link>
               ))}
             </div>
-            <div className="w-full border flex items-center justify-center relative">
+            <div className="w-full border border-red-600 flex items-center justify-center relative">
               <main>{children}</main>
             </div>
           </div>

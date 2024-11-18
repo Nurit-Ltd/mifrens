@@ -58,6 +58,11 @@ body {
   box-shadow: 0px 1px 0px 0px #eaf46b inset;
   box-shadow: 0px 1px 0px 0px #fbf86b inset;
 }
+.next-button-character {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%);
+  box-shadow: 0px 1px 0px 0px #eaf46b inset;
+  box-shadow: 0px 1px 0px 0px #fbf86b inset;
+}
 
 .nav-select-char {
   background: linear-gradient(
