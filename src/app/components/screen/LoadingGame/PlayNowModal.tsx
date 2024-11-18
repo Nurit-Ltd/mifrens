@@ -1,59 +1,119 @@
+"use client";
+
 import Image from "next/image";
-import React from "react";
+import { useState } from "react";
 import crown from "../../../../assets/crown.svg";
 import frameDots from "../../../../assets/dots-frame.svg";
 import crownTwo from "../../../../assets/main-crown.svg";
 import bgForest from "../../../../assets/modal-bg-forest.svg";
 
-type PlayNowModalProps = {
-  closeModal: () => void;
-};
+const PlayNowModal = () => {
+  const [currentStep, setCurrentStep] = useState<"story" | "note">("story");
 
-const PlayNowModal: React.FC<PlayNowModalProps> = ({ closeModal }) => {
+  const handleNext = () => {
+    if (currentStep === "story") {
+      setCurrentStep("note");
+    } else if (currentStep === "note") {
+      window.location.href = "./ton";
+    }
+  };
+
   return (
     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center">
       <div className="w-[812px] h-[375px] bg-[#081626] relative">
-        <div className="relative z-20 pt-[52px] pl-[87px] flex gap-5">
-          <div className="w-[204px] h-[271px] rounded p-1 bg-[#29355733]/[20%] frame-shape relative">
-            <Image src={crown} alt="crown" className="w-full h-full" />
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-              <Image src={crownTwo} alt="crownTwo" className="w-full h-full" />
-            </div>
-          </div>
-          <div>
-            <div className="w-[396px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
-              <h4 className="text-xs font-medium tracking-[6%] text-center text-white">
-                STORY
-              </h4>
-              <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+        {/* Show Story Part */}
+        {currentStep === "story" && (
+          <div
+            id="story-part"
+            className="relative z-20 pt-[52px] pl-[87px] flex gap-5"
+          >
+            <div className="w-[204px] h-[271px] rounded p-1 bg-[#29355733]/[20%] frame-shape relative">
+              <Image src={crown} alt="crown" className="w-full h-full" />
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
                 <Image
-                  src={frameDots}
-                  alt="frameDots"
+                  src={crownTwo}
+                  alt="crownTwo"
                   className="w-full h-full"
                 />
               </div>
             </div>
-            <div className="mt-5 flex items-center justify-end">
-              <h4 className="w-[354px] text-xs leading-6 tracking-[1%] text-white/[70%]">
-                In the vast and dynamic expanse of the Cryptoverse, powerful
-                blockchains—
-                <span className="font-bold">
-                  Ethereum, Solana, Binance Smart Chain (BSC), TON
-                </span>
-                , and more—are gearing up for an epic confrontation. An ancient
-                prophecy has foretold the emergence of the legendary Bull Crown,
-                an artifact that bestows unparalleled power, prestige, and
-                untold riches upon the blockchain that claims it.
-              </h4>
+            <div>
+              <div className="w-[396px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
+                <h4 className="text-xs font-medium tracking-[6%] text-center text-white">
+                  STORY
+                </h4>
+                <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                  <Image
+                    src={frameDots}
+                    alt="frameDots"
+                    className="w-full h-full"
+                  />
+                </div>
+              </div>
+              <div className="mt-5 flex items-center justify-end">
+                <h4 className="w-[354px] text-xs leading-6 tracking-[1%] text-white/[70%]">
+                  In the vast and dynamic expanse of the Cryptoverse, powerful
+                  blockchains—
+                  <span className="font-bold">
+                    Ethereum, Solana, Binance Smart Chain (BSC), TON
+                  </span>
+                  , and more—are gearing up for an epic confrontation. An
+                  ancient prophecy has foretold the emergence of the legendary
+                  Bull Crown, an artifact that bestows unparalleled power,
+                  prestige, and untold riches upon the blockchain that claims
+                  it.
+                </h4>
+              </div>
             </div>
           </div>
-        </div>
-        <div className="pt-1.5 pr-7 flex items-center justify-end relative z-20">
-          <button className="w-[147px] h-8 next-button rounded flex items-center justify-center font-semibold text-darkBlue">
+        )}
+
+        {/* Show Note Part */}
+        {currentStep === "note" && (
+          <div id="note-part" className="relative z-20 pt-[78px]">
+            <div>
+              <div className="w-full flex items-center justify-center">
+                <div className="w-[464px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
+                  <h4 className="text-xs font-medium tracking-[6%] text-center text-white">
+                    Note
+                  </h4>
+                  <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                    <Image
+                      src={frameDots}
+                      alt="frameDots"
+                      className="w-full h-full"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div className="mt-5 max-w-[639px] mx-auto text-center">
+                <h4 className="text-white/[70%] font-normal tracking-[1%] leading-8 text-center">
+                  Join the battle for the Bull Crown and claim your riches!
+                </h4>
+                <h4 className="text-white/[70%] font-normal tracking-[1%] leading-8 text-center">
+                  Choose your blockchain, dominate the competition, and earn
+                  rewards ? {""}
+                </h4>
+                <h4 className="text-white/[70%] font-bold tracking-[1%] leading-8 text-center">
+                  Once you select a character you can’t change it.
+                </h4>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Next Button */}
+        <div className="absolute bottom-6 right-7 flex items-center justify-end">
+          <button
+            onClick={handleNext}
+            className="w-[147px] h-8 next-button rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"
+          >
             Next
           </button>
         </div>
-        <div className=" absolute top-0 left-0 right-0 z-10">
+
+        {/* Background Image */}
+        <div className="absolute top-0 left-0 right-0 z-10">
           <Image src={bgForest} alt="" />
         </div>
       </div>

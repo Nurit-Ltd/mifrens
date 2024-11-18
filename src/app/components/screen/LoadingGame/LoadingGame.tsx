@@ -23,7 +23,7 @@ const LoadingGame = () => {
     }, 50);
   }, []);
   const openModal = () => setIsModalOpen(true);
-  const closeModal = () => setIsModalOpen(false);
+  // const closeModal = () => setIsModalOpen(false);
   return (
     <div className="relative flex flex-col items-center justify-center min-h-screen">
       {/* Background Image */}
@@ -60,7 +60,7 @@ const LoadingGame = () => {
         )}
       </div>
       {/* Modal */}
-      {isModalOpen && <PlayNowModal closeModal={closeModal} />}
+      {isModalOpen && <PlayNowModal />}
     </div>
   );
 };
