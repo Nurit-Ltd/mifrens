@@ -17,19 +17,22 @@ export default function Characterlyout({
       <body className="flex flex-col items-center justify-center min-h-screen">
         <div className="w-[812px] h-[375px] bg-[url('/bg-character-select.svg')] bg-[#081626] text-white">
           <CharacterSelectNav />
-          <div className=" grid grid-cols-5">
-            <div className="col-span-1 flex flex-col gap-2">
-              <Link href={"./ton"} className="">
+          <div className="flex gap-2">
+            <div className="pt-9 pl-6 flex flex-col gap-2">
+              <Link
+                href={"./ton"}
+                className="w-[71px] h-[29px] flex items-center justify-center gap-1 border-[.5px] rounded-sm bg-[#293557]/[20%] border-white/[30%]"
+              >
                 Ton
               </Link>
-              <Link href={"./sol"} className="">
+              <Link href={"./sol"} className="active-nav">
                 Sol
               </Link>
               <Link href={"./eth"} className="">
                 Eth
               </Link>
             </div>
-            <div className="col-span-4">
+            <div className="w-full border flex items-center justify-center">
               <main>{children}</main>
             </div>
           </div>
