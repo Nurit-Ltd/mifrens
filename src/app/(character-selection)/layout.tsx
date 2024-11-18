@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CharacterSelectNav from "../components/shared/Navbar/CharacterSelectNav";
 
 export const metadata: Metadata = {
   title: "Character Selection",
@@ -12,24 +13,28 @@ export default function Characterlyout({
   children: React.ReactNode;
 }>) {
   return (
-    <section>
-      <p>navbar</p>
-      <div className=" grid grid-cols-5">
-        <div className="col-span-1">
-          <Link href={"./ton"} className="">
-            Ton
-          </Link>
-          <Link href={"./sol"} className="">
-            Sol
-          </Link>
-          <Link href={"./eth"} className="">
-            Eth
-          </Link>
+    <html lang="en">
+      <body className="flex flex-col items-center justify-center min-h-screen">
+        <div className="w-[812px] h-[375px] bg-[url('/bg-character-select.svg')] bg-[#081626] text-white">
+          <CharacterSelectNav />
+          <div className=" grid grid-cols-5">
+            <div className="col-span-1 flex flex-col gap-2">
+              <Link href={"./ton"} className="">
+                Ton
+              </Link>
+              <Link href={"./sol"} className="">
+                Sol
+              </Link>
+              <Link href={"./eth"} className="">
+                Eth
+              </Link>
+            </div>
+            <div className="col-span-4">
+              <main>{children}</main>
+            </div>
+          </div>
         </div>
-        <div className="col-span-5">
-          <main>{children}</main>
-        </div>
-      </div>
-    </section>
+      </body>
+    </html>
   );
 }

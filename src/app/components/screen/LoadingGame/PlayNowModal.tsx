@@ -114,7 +114,7 @@ const PlayNowModal = () => {
 
         {/* Background Image */}
         <div className="absolute top-0 left-0 right-0 z-10">
-          <Image src={bgForest} alt="" />
+          <Image src={bgForest} alt="bgForest" />
         </div>
       </div>
     </div>
