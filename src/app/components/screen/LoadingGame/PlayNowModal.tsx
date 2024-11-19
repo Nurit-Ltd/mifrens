@@ -2,9 +2,9 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import crownTwo from "../../../../assets/crown-big.svg";
 import crown from "../../../../assets/crown.svg";
 import frameDots from "../../../../assets/dots-frame.svg";
-import crownTwo from "../../../../assets/main-crown.svg";
 import bgForest from "../../../../assets/modal-bg-forest.svg";
 
 const PlayNowModal = () => {
@@ -29,7 +29,7 @@ const PlayNowModal = () => {
           >
             <div className="w-[204px] h-[271px] rounded p-1 bg-[#29355733]/[20%] frame-shape relative">
               <Image src={crown} alt="crown" className="w-full h-full" />
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px]">
                 <Image
                   src={crownTwo}
                   alt="crownTwo"
