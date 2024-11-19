@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 
 // Assets
@@ -10,6 +9,7 @@ import slabShadow from "../../../../assets/character-select/slab-shadow.svg";
 import slab from "../../../../assets/character-select/slab.svg";
 import frameDots from "../../../../assets/dots-frame.svg";
 import CharacterButton from "../../shared/Button/CharacterButton";
+import ConfirmationModal from "./ConfirmationModal";
 import InfoDetailsCard from "./InfoDetails/InfoDetailsCard";
 
 // Types
@@ -33,11 +33,16 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
   const [selectedCharacter, setSelectedCharacter] = useState(
     initialSelectedCharacter || characters[0]?.id
   );
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   const selectedCharacterData = characters.find(
     (char) => char.id === selectedCharacter
   );
 
+  const handleConfirm = () => {
+    // Navigate to the next route
+    window.location.href = "./home";
+  };
   return (
     <div className="w-full h-full">
       {/* Character Display */}
@@ -112,13 +117,21 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
 
       {/* Next Button */}
       <div className="absolute bottom-6 right-7">
-        <Link
-          href={"./home"}
+        <button
+          onClick={() => setIsModalOpen(true)}
           className="w-[116px] h-8 next-button-character rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"
         >
           Next
-        </Link>
+        </button>
       </div>
+      {isModalOpen && (
+        <ConfirmationModal
+          isOpen={isModalOpen}
+          characterName={selectedCharacterData?.name || "this character"}
+          onConfirm={handleConfirm}
+          onClose={() => setIsModalOpen(false)}
+        />
+      )}
     </div>
   );
 };
