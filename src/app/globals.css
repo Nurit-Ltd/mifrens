@@ -89,3 +89,8 @@ body {
     );
   backdrop-filter: blur(16.700000762939453px);
 }
+.active-sm-character {
+  backdrop-filter: blur(20.49545669555664px);
+
+  box-shadow: 0px 0px 3.81px 0px #c9d15e73;
+}

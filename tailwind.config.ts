@@ -15,6 +15,8 @@ const config: Config = {
       borderImage: {
         "gradient-active-tab":
           "linear-gradient(99.47deg, rgba(255, 255, 255, 0.2) 10.17%, rgba(255, 255, 255, 0) 40.66%, #C9D15E 67.15%)",
+        "active-gradient-cha-sm":
+          "linear-gradient(0deg, #C9D15E 0%, #8A921A 100%)",
       },
       borderWidth: {
         "0.5": "0.5px",
