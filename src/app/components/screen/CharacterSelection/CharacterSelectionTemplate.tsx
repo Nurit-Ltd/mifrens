@@ -82,7 +82,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
 
       {/* Character Buttons */}
       <div className="absolute top-[77px] left-[103px] w-[150px] h-[180px] border-[.66px] border-white/[30%] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] blur-select-char-main-button">
-        <div className="grid grid-cols-2 gap-[10.8px]">
+        <div className="grid grid-cols-2 gap-y-1.5 gap-x-[10.8px]">
           {characters.map((character) => (
             <CharacterButton
               key={character.id}
