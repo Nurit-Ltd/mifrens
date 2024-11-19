@@ -1,4 +1,6 @@
+import Image from "next/image";
 import React from "react";
+import close from "../../../../assets/character-select/close.svg";
 
 interface ModalProps {
   isOpen: boolean;
@@ -16,38 +18,43 @@ const ConfirmationModal: React.FC<ModalProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-40">
-      <div className="w-[400px] bg-white rounded-lg shadow-lg p-6 relative">
+    <div className="fixed inset-0 bg-[#050A1CD4] flex items-center justify-center z-40">
+      <div className="w-[390px] h-[207px] bg-[#121C38]/[50%] confirm-modal relative">
+        <div className="w-full h-9 rounded-tl-lg rounded-tr-lg flex items-center justify-center confirm-header bg-[#0E1E3E]">
+          <h3 className="text-lg font-semibold text-[#C5C9D1]">Confirmation</h3>
+        </div>
+        <div className="pl-[30px] pt-[30px]">
+          <p className="text-sm text-white/[70%] max-w-[300px]">
+            Are you sure you want to proceed with{" "}
+            <span className="font-bold">{characterName}</span>. You can’t change
+            this character once you proceed.
+          </p>
+        </div>
+        <div className="mt-7 flex items-center justify-center">
+          <div className="flex items-center gap-6">
+            <button
+              className="w-[116px] h-8 rounded back-button font-semibold text-[#E7E9EC] flex items-center justify-center"
+              onClick={onClose}
+            >
+              Back
+            </button>
+            <button
+              className="w-[116px] h-8 rounded proceed-button font-semibold text-[#0C1A35] flex items-center justify-center"
+              onClick={onConfirm}
+            >
+              Proceed
+            </button>
+          </div>
+        </div>
         {/* Close Button */}
         <button
-          className="absolute top-2 right-2 text-gray-500 hover:text-gray-800"
+          className="absolute top-[-11.77px] right-[-11.77px] w-[30.39px] h-[30.39px] rounded-full flex items-center justify-center close-modal cursor-pointer"
           onClick={onClose}
         >
-          &times;
+          <Image src={close} alt="close" />
         </button>
-        {/* Modal Title */}
-        <h3 className="text-lg font-semibold text-gray-800">Are you sure?</h3>
+
         {/* Modal Message */}
-        <p className="text-gray-600 mt-2">
-          Are you sure you want to proceed with{" "}
-          <span className="font-semibold">{characterName}</span>? You can’t
-          change this character once you proceed.
-        </p>
-        {/* Buttons */}
-        <div className="mt-4 flex justify-end space-x-3">
-          <button
-            className="px-4 py-2 text-gray-800 bg-gray-200 rounded hover:bg-gray-300"
-            onClick={onClose}
-          >
-            Cancel
-          </button>
-          <button
-            className="px-4 py-2 text-white bg-blue-600 rounded hover:bg-blue-700"
-            onClick={onConfirm}
-          >
-            Proceed
-          </button>
-        </div>
       </div>
     </div>
   );
