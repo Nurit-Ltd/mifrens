@@ -7,6 +7,7 @@ import characterOne from "../../../assets/character-select/characters-one.svg";
 import characterSmOne from "../../../assets/character-select/characters-sm-one.svg";
 import characterSmTwo from "../../../assets/character-select/characters-sm-two.svg";
 import characterTwo from "../../../assets/character-select/characters-two.svg";
+import gunOne from "../../../assets/character-select/gun-one.svg";
 import light from "../../../assets/character-select/light.svg";
 import slabShadow from "../../../assets/character-select/slab-shadow.svg";
 import slab from "../../../assets/character-select/slab.svg";
@@ -72,8 +73,8 @@ const TonPage = () => {
           <Image src={light} alt="light" />
         </div>
       </div>
-
-      <div className="absolute top-9 left-0 w-[150px] h-[180px] border-[.66px] border-white/[30%] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] blur-select-char-main-button flex gap-[10.8px]">
+      {/* character Button */}
+      <div className="absolute top-[77px] left-[103px] w-[150px] h-[180px] border-[.66px] border-white/[30%] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] blur-select-char-main-button flex gap-[10.8px]">
         {characters.map((character) => (
           <CharacterButton
             key={character.id}
@@ -82,6 +83,39 @@ const TonPage = () => {
             onClick={setSelectedCharacter}
           />
         ))}
+      </div>
+
+      <div className="absolute top-[83px] right-6 z-30">
+        <div className="w-[228px] p-3 rounded border border-white/[30%] coin-nav bg-[#293557]/[30%] space-y-2.5 relative">
+          <h4 className="text-xs text-[#E7E9EC]">
+            Shoots enemies with his gun
+          </h4>
+          <div className="space-y-[2px]">
+            <h5 className="text-[8px] text-[#C5C9D1] tracking-[-1%] uppercase">
+              TRAITS
+            </h5>
+            <div className="grid grid-cols-2  gap-2.5">
+              <div className="flex items-center gap-1">
+                <div className="w-[6px] h-[6px] rounded-full bg-[#E1892B]"></div>
+                <h4 className="text-xs text-[#E7E9EC]">Charismatic</h4>
+              </div>
+              <div className="flex items-center gap-1">
+                <div className="w-[6px] h-[6px] rounded-full bg-[#E1892B]"></div>
+                <h4 className="text-xs text-[#E7E9EC]">Visionary</h4>
+              </div>
+            </div>
+          </div>
+          <div className="p-2 rounded-md coin-nav gun-div flex flex-col gap-1 items-center justify-center">
+            <h5 className="text-[8px] text-[#C5C9D1] tracking-[-1%] uppercase">
+              WEAPON
+            </h5>
+            <Image src={gunOne} alt="gunOne" />
+            <h5 className="text-[8px] bg-text-gradient bg-clip-text text-transparent font-semibold tracking-[5%] uppercase">
+              ENFORCER GUN
+            </h5>
+          </div>
+          <div className=" absolute top-0 left-0">inFo</div>
+        </div>
       </div>
       <div className="absolute bottom-6 right-7">
         <Link

@@ -18,6 +18,10 @@ const config: Config = {
         "active-gradient-cha-sm":
           "linear-gradient(0deg, #C9D15E 0%, #8A921A 100%)",
       },
+      backgroundImage: {
+        "text-gradient":
+          "linear-gradient(180deg, #ABB628 0%, #C4D030 50%, #C4D030 100%)",
+      },
       borderWidth: {
         "0.5": "0.5px",
       },

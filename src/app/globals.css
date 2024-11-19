@@ -97,3 +97,11 @@ body {
 .blur-select-char-main-button {
   backdrop-filter: blur(22.136390686035156px);
 }
+.gun-div {
+  background: linear-gradient(
+    263.3deg,
+    rgba(41, 53, 87, 0) 2.14%,
+    rgba(41, 53, 87, 0.3) 49.94%,
+    rgba(41, 53, 87, 0) 98.71%
+  );
+}
