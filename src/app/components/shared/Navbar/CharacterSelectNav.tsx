@@ -1,8 +1,11 @@
 import Image from "next/image";
+import { useState } from "react";
 import coin from "../../../../assets/character-select/f-coin.svg";
 import menuBar from "../../../../assets/character-select/menubar.svg";
+import NavModal from "./NavModal";
 
 const CharacterSelectNav = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <nav className="w-full px-6 h-10 bg-[#0C17244D]/[30%] flex items-center justify-between border-bottom-10-white">
       <div className="w-[142px] h-6 nav-select-char flex items-center justify-center">
@@ -15,10 +18,14 @@ const CharacterSelectNav = () => {
           <Image src={coin} alt="coin" />
           <h5 className="text-xs">0</h5>
         </div>
-        <button className="w-[22px] h-[22px] bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center">
+        <button
+          onClick={() => setIsMenuOpen(true)}
+          className="w-[22px] h-[22px] bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center"
+        >
           <Image src={menuBar} alt="menuBar" />
         </button>
       </div>
+      {isMenuOpen && <NavModal onClose={() => setIsMenuOpen(false)} />}
     </nav>
   );
 };
