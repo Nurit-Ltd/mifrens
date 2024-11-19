@@ -38,7 +38,7 @@ export default function CharacterLayout({
                 </Link>
               ))}
             </div>
-            <div className="w-full border border-red-600 flex items-center justify-center">
+            <div className="w-full flex items-center justify-center">
               <main>{children}</main>
             </div>
           </div>

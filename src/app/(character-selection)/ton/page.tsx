@@ -1,53 +1,21 @@
 "use client";
 import InfoDetailsCard from "@/app/components/screen/CharacterSelection/InfoDetails/InfoDetailsCard";
 import CharacterButton from "@/app/components/shared/Button/CharacterButton";
+import { characters } from "@/app/data/TonAllData";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import characterOne from "../../../assets/character-select/characters-one.svg";
-import characterSmOne from "../../../assets/character-select/characters-sm-one.svg";
-import characterSmTwo from "../../../assets/character-select/characters-sm-two.svg";
-import characterTwo from "../../../assets/character-select/characters-two.svg";
-import gunOne from "../../../assets/character-select/gun-one.svg";
 import light from "../../../assets/character-select/light.svg";
 import slabShadow from "../../../assets/character-select/slab-shadow.svg";
 import slab from "../../../assets/character-select/slab.svg";
 import frameDots from "../../../assets/dots-frame.svg";
 
-// Character data
-const characters = [
-  {
-    id: "characterOne",
-    name: "SIR M’FREN",
-    image: characterOne,
-    smImage: characterSmOne,
-    info: "Shoots enemies with his gun",
-    traits: ["Charismatic", "Visionary"],
-    weapon: {
-      name: "ENFORCER GUN",
-      image: gunOne,
-    },
-  },
-  {
-    id: "characterTwo",
-    name: "NOT",
-    image: characterTwo,
-    smImage: characterSmTwo,
-    info: "Creates a deadly explosion",
-    traits: ["Mysterious", "Elusive"],
-    weapon: {
-      name: "NOT BOMB",
-      image: gunOne,
-    },
-  },
-];
-
 const TonPage = () => {
   const [selectedCharacter, setSelectedCharacter] = useState(characters[0].id);
 
   return (
-    <div className="w-full h-full border border-green-600">
-      <div className="w-[348px] h-[302px] border border-red-500 relative">
+    <div className="w-full h-full">
+      <div className="w-[348px] h-[302px] relative">
         <div className="flex items-center justify-center">
           <div className="w-[188px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
             <h4 className="text-xs font-medium tracking-[6%] text-center text-white">
@@ -87,17 +55,20 @@ const TonPage = () => {
         </div>
       </div>
       {/* character Button */}
-      <div className="absolute top-[77px] left-[103px] w-[150px] h-[180px] border-[.66px] border-white/[30%] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] blur-select-char-main-button flex gap-[10.8px]">
-        {characters.map((character) => (
-          <CharacterButton
-            key={character.id}
-            character={character}
-            selectedCharacter={selectedCharacter}
-            onClick={setSelectedCharacter}
-          />
-        ))}
+      <div className="absolute top-[77px] left-[103px] w-[150px] h-[180px] border-[.66px] border-white/[30%] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] blur-select-char-main-button">
+        <div className="grid grid-cols-2 gap-[10.8px]">
+          {characters.map((character) => (
+            <CharacterButton
+              key={character.id}
+              character={character}
+              selectedCharacter={selectedCharacter}
+              onClick={setSelectedCharacter}
+            />
+          ))}
+        </div>
       </div>
 
+      {/* Info Details  */}
       <div className="absolute top-[61px] left-[567.93px] h-6 px-2 pt-1 pb-[2px] info-div border-[.5px] border-white/[51%] coin-nav rounded-tl rounded-tr">
         <h4 className="text-xs font-medium tracking-[-1%] text-[#C4D030]">
           Info
