@@ -81,7 +81,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
       </div>
 
       {/* Character Buttons */}
-      <div className="absolute top-[77px] left-[103px] w-[150px] h-[180px] border-[.66px] border-white/[30%] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] blur-select-char-main-button">
+      <div className="absolute top-[77px] left-[103px] w-[150px] h-[180px] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] border-30-0-30-white blur-select-char-main-button">
         <div className="grid grid-cols-2 gap-y-1.5 gap-x-[10.8px]">
           {characters.map((character) => (
             <CharacterButton
@@ -95,13 +95,13 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
       </div>
 
       {/* Info Details */}
-      <div className="absolute top-[61px] left-[567.93px] h-6 px-2 pt-1 pb-[2px] info-div border-[.5px] border-white/[51%] coin-nav rounded-tl rounded-tr">
+      <div className="absolute top-[61px] left-[567.93px] h-6 px-2 pt-1 pb-[2px] info-div border-51-0-51-white coin-nav rounded-tl rounded-tr">
         <h4 className="text-xs font-medium tracking-[-1%] text-[#C4D030]">
           Info
         </h4>
       </div>
       <div className="absolute top-[83px] right-6 z-30">
-        <div className="w-[228px] p-3 rounded border border-white/[30%] coin-nav bg-[#293557]/[30%] relative">
+        <div className="w-[228px] p-3 rounded-tr border-30-0-30-white coin-nav bg-[#293557]/[30%] relative">
           {characters
             .filter((char) => char.id === selectedCharacter)
             .map((character) => (

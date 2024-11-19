@@ -27,7 +27,7 @@ export default function CharacterLayout({
                 <Link
                   key={link.path}
                   href={link.path}
-                  className={`w-[71px] h-[29px] flex items-center justify-center gap-1 font-medium text-sm uppercase cursor-pointer ${
+                  className={`w-[71px] h-[29px] flex items-center justify-center gap-1 font-medium text-sm uppercase cursor-pointer rounded-sm ${
                     isActive(link.path)
                       ? "active-bg-tab gradient-active-tab text-[#C9D15E]"
                       : "bg-[#293557]/[20%] border-gradient-custom text-white"

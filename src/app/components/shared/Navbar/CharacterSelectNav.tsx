@@ -4,7 +4,7 @@ import menuBar from "../../../../assets/character-select/menubar.svg";
 
 const CharacterSelectNav = () => {
   return (
-    <nav className="w-full px-6 h-10 bg-[#0C17244D]/[30%] flex items-center justify-between border-b border-white/[10%]">
+    <nav className="w-full px-6 h-10 bg-[#0C17244D]/[30%] flex items-center justify-between border-bottom-10-white">
       <div className="w-[142px] h-6 nav-select-char flex items-center justify-center">
         <h4 className="text-[13px] font-semibold tracking-[-1%] text-white uppercase">
           Character select

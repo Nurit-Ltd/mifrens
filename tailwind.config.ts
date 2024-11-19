@@ -35,6 +35,7 @@ const config: Config = {
           "border-image-source":
             "linear-gradient(99.47deg, rgba(255, 255, 255, 0.2) 10.17%, rgba(255, 255, 255, 0) 40.66%, #C9D15E 67.15%)",
           "border-image-slice": "1",
+          borderRadius: "2px",
         },
         ".border-gradient-custom": {
           border: "0.5px solid",
@@ -42,6 +43,24 @@ const config: Config = {
             "linear-gradient(111.93deg, rgba(255, 255, 255, 0.3) 10.34%, rgba(255, 255, 255, 0) 50.73%, rgba(255, 255, 255, 0.3) 85.83%)",
           "border-image-slice": "1",
           borderRadius: "2px",
+        },
+        ".border-30-0-30-white": {
+          border: "0.66px solid",
+          "border-image-source":
+            "linear-gradient(111.93deg, rgba(255, 255, 255, 0.3) 10.34%, rgba(255, 255, 255, 0) 50.73%, rgba(255, 255, 255, 0.3) 85.83%)",
+          "border-image-slice": "1",
+        },
+        ".border-51-0-51-white": {
+          border: "0.5px solid",
+          "border-image-source":
+            "linear-gradient(111.93deg, rgba(255, 255, 255, 0.51) 10.34%, rgba(255, 255, 255, 0) 50.73%, rgba(255, 255, 255, 0.51) 85.83%)",
+          "border-image-slice": "1",
+        },
+        ".border-bottom-10-white": {
+          borderBottom: "1px solid",
+          "border-image-source":
+            "linear-gradient(111.93deg, rgba(255, 255, 255, 0.1) 10.34%, rgba(255, 255, 255, 0) 50.73%, rgba(255, 255, 255, 0.1) 85.83%)",
+          "border-image-slice": "1",
         },
       });
     },
