@@ -1,0 +1,42 @@
+import Image from "next/image";
+import coin from "../../../../assets/character-select/f-coin.svg";
+import menuBar from "../../../../assets/character-select/menubar.svg";
+import navClinton from "../../../../assets/home/nav-avatar.svg";
+import rankStar from "../../../../assets/home/rank-star.svg";
+
+const HomeNav = () => {
+  return (
+    <nav className="w-full px-8 pt-[10.86px] pb-1 h-[51.86px] flex items-start justify-between">
+      <div className="flex items-center w-[105px] h-[37px]">
+        <div className="z-20 relative">
+          <Image src={navClinton} alt="navClinton" className="h-[37.5px]" />
+          <div className="absolute bottom-[-8px] left-[-12px]">
+            <Image src={rankStar} alt="rankStar" />
+          </div>
+        </div>
+        <div className="w-[76px] h-[37px] pr-1.5 pl-4 border border-white/[12%] ml-[-8px] bg-[#0A1C33] rounded-br rounded-tr coin-nav flex items-center">
+          <div>
+            <h4 className="text-xs text-white">Clinton</h4>
+            <div className="flex items-center gap-[3px]">
+              <h5 className="text-[10px] leading-[-1%] text-white/[50%]">
+                Rank
+              </h5>
+              <h5 className="text-[10px] font-semibold text-[#C9D15E]">0</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="flex items-center gap-[9px]">
+        <div className="w-[97px] h-[22px] pl-1 py-1 pr-2 bg-gradient-to-r from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center gap-1">
+          <Image src={coin} alt="coin" />
+          <h5 className="text-xs">23,432</h5>
+        </div>
+        <button className="w-[22px] h-[22px] bg-gradient-to-r from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center">
+          <Image src={menuBar} alt="menuBar" />
+        </button>
+      </div>
+    </nav>
+  );
+};
+
+export default HomeNav;
