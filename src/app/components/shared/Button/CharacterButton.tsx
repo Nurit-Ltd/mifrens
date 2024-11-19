@@ -15,7 +15,7 @@ const CharacterButton = ({ character, selectedCharacter, onClick }) => {
   return (
     <div
       onClick={() => onClick(character.id)}
-      className={`w-[57.11px] h-[54px] bg-[#0D1331]/[50%] rounded-[4.91px] flex items-center justify-center relative ${
+      className={`w-[57.11px] h-[54px] bg-[#0D1331]/[50%] rounded-[4.91px] flex items-center justify-center relative cursor-pointer ${
         isSelected
           ? "border-[1.35px] active-sm-character border-[#C9D15E]"
           : "border-[.68px] border-white/[12%]"
