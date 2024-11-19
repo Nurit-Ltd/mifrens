@@ -94,3 +94,6 @@ body {
 
   box-shadow: 0px 0px 3.81px 0px #c9d15e73;
 }
+.blur-select-char-main-button {
+  backdrop-filter: blur(22.136390686035156px);
+}

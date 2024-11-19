@@ -1,11 +1,8 @@
 "use client";
+import CharacterButton from "@/app/components/shared/Button/CharacterButton";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import bottomLeftColor from "../../../assets/character-select/bottom-left-color-tri.svg";
-import bottomLeft from "../../../assets/character-select/bottom-left-tri.svg";
-import bottomRightColor from "../../../assets/character-select/bottom-right-color-tri.svg";
-import bottomRight from "../../../assets/character-select/bottom-right-tri.svg";
 import characterOne from "../../../assets/character-select/characters-one.svg";
 import characterSmOne from "../../../assets/character-select/characters-sm-one.svg";
 import characterSmTwo from "../../../assets/character-select/characters-sm-two.svg";
@@ -13,11 +10,6 @@ import characterTwo from "../../../assets/character-select/characters-two.svg";
 import light from "../../../assets/character-select/light.svg";
 import slabShadow from "../../../assets/character-select/slab-shadow.svg";
 import slab from "../../../assets/character-select/slab.svg";
-import bgGlow from "../../../assets/character-select/sm-characters-glow.svg";
-import topLeftColor from "../../../assets/character-select/top-left-color-tri.svg";
-import topLeft from "../../../assets/character-select/top-left-tri.svg";
-import topRightColor from "../../../assets/character-select/top-right-color-tri.svg";
-import topRight from "../../../assets/character-select/top-right-tri.svg";
 import frameDots from "../../../assets/dots-frame.svg";
 
 // Character data
@@ -81,68 +73,14 @@ const TonPage = () => {
         </div>
       </div>
 
-      <div className="absolute top-9 left-0 flex gap-[10.8px]">
-        {/* Dynamically generate buttons */}
+      <div className="absolute top-9 left-0 w-[150px] h-[180px] border-[.66px] border-white/[30%] rounded-[2.65px] px-3 py-2.5 bg-[#293557]/[30%] blur-select-char-main-button flex gap-[10.8px]">
         {characters.map((character) => (
-          <div
+          <CharacterButton
             key={character.id}
-            onClick={() => setSelectedCharacter(character.id)}
-            className={`w-[57.11px] h-[54px] bg-[#0D1331]/[50%]  rounded-[4.91px] flex items-center justify-center relative ${
-              selectedCharacter === character.id
-                ? "border-[1.35px] active-sm-character border-[#C9D15E]"
-                : " border-[.68px] border-white/[12%]"
-            }`}
-          >
-            <div
-              className={`w-[53.56px] h-[50px] border-[.27px]  rounded-[2.7px] border-opacity-20 relative z-30 ${
-                selectedCharacter === character.id
-                  ? "border-[#C3CB57]"
-                  : "border-[#D9D9D9]"
-              } `}
-            >
-              {selectedCharacter === character.id ? (
-                <div>
-                  <div className="absolute top-[1.2px] left-[1.2px]">
-                    <Image src={topLeftColor} alt="topLeftColor" />
-                  </div>
-                  <div className="absolute top-[1.2px] right-[1.2px]">
-                    <Image src={topRightColor} alt="topRightColor" />
-                  </div>
-                  <div className="absolute bottom-[1.2px] left-[1.2px] z-30">
-                    <Image src={bottomLeftColor} alt="bottomLeftColor" />
-                  </div>
-                  <div className="absolute bottom-[1.2px] right-[1.2px] z-30">
-                    <Image src={bottomRightColor} alt="bottomRightColor" />
-                  </div>
-                </div>
-              ) : (
-                <div>
-                  <div className="absolute top-[1.2px] left-[1.2px]">
-                    <Image src={topLeft} alt="topLeft" />
-                  </div>
-                  <div className="absolute top-[1.2px] right-[1.2px]">
-                    <Image src={topRight} alt="topRight" />
-                  </div>
-                  <div className="absolute bottom-[1.2px] left-[1.2px] z-30">
-                    <Image src={bottomLeft} alt="bottomLeft" />
-                  </div>
-                  <div className="absolute bottom-[1.2px] right-[1.2px] z-30">
-                    <Image src={bottomRight} alt="bottomRight" />
-                  </div>
-                </div>
-              )}
-            </div>
-            <div className="absolute bottom-0 z-20">
-              <Image src={character.smImage} alt="character" />
-            </div>
-            {selectedCharacter === character.id ? (
-              <div className="absolute bottom-0 z-10">
-                <Image src={bgGlow} alt="bgGlow" />
-              </div>
-            ) : (
-              ""
-            )}
-          </div>
+            character={character}
+            selectedCharacter={selectedCharacter}
+            onClick={setSelectedCharacter}
+          />
         ))}
       </div>
       <div className="absolute bottom-6 right-7">
