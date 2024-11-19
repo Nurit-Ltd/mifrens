@@ -99,8 +99,8 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </div>
       </div>
 
-      {/* Info Details */}
-      <div className="absolute top-[61px] left-[567.93px] h-6 px-2 pt-1 pb-[2px] info-div border-51-0-51-white coin-nav rounded-tl rounded-tr">
+      {/* Info Details border-51-0-51-white */}
+      <div className="absolute top-[61px] left-[567.93px] h-6 px-2 pt-1 pb-[2px] border-[.5px] border-white/[51%] info-div coin-nav rounded-tl rounded-tr">
         <h4 className="text-xs font-medium tracking-[-1%] text-[#C4D030]">
           Info
         </h4>
