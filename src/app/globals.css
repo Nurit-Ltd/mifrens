@@ -105,3 +105,15 @@ body {
     rgba(41, 53, 87, 0) 98.71%
   );
 }
+.info-div {
+  background: linear-gradient(
+      0deg,
+      rgba(41, 53, 87, 0.5),
+      rgba(41, 53, 87, 0.5)
+    ),
+    linear-gradient(
+      1.09deg,
+      rgba(196, 208, 48, 0.25) 0.99%,
+      rgba(196, 208, 48, 0) 118.94%
+    );
+}

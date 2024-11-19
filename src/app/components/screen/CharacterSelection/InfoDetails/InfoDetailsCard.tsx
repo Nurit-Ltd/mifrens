@@ -1,0 +1,38 @@
+import Image from "next/image";
+
+const InfoDetailsCard = ({ character }) => {
+  return (
+    <div className="space-y-2.5">
+      {/* Info */}
+      <h4 className="text-xs text-[#E7E9EC]">{character.info}</h4>
+
+      {/* Traits */}
+      <div className="space-y-[2px]">
+        <h5 className="text-[8px] text-[#C5C9D1] tracking-[-1%] uppercase">
+          TRAITS
+        </h5>
+        <div className="grid grid-cols-2 gap-2.5">
+          {character.traits.map((trait, index) => (
+            <div className="flex items-center gap-1" key={index}>
+              <div className="w-[6px] h-[6px] rounded-full bg-[#E1892B]"></div>
+              <h4 className="text-xs text-[#E7E9EC]">{trait}</h4>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Weapon */}
+      <div className="p-2 rounded-md coin-nav gun-div flex flex-col gap-1 items-center justify-center">
+        <h5 className="text-[8px] text-[#C5C9D1] tracking-[-1%] uppercase">
+          WEAPON
+        </h5>
+        <Image src={character.weapon.image} alt="weapon" />
+        <h5 className="text-[8px] bg-text-gradient bg-clip-text text-transparent font-semibold tracking-[5%] uppercase">
+          {character.weapon.name}
+        </h5>
+      </div>
+    </div>
+  );
+};
+
+export default InfoDetailsCard;
