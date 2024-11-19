@@ -6,7 +6,7 @@ import gunOne from "../../assets/character-select/gun-one.svg";
 import gunTwo from "../../assets/character-select/gun-two.svg";
 
 
-export const characters = [
+export const tonCharacters = [
   {
     id: "characterOne",
     name: "SIR M’FREN",

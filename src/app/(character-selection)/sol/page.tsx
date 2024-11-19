@@ -1,5 +1,13 @@
-const SolanaPage = () => {
-  return <div>SolanaPage</div>;
+import CharacterSelectionTemplate from "@/app/components/screen/CharacterSelection/CharacterSelectionTemplate";
+import { solCharacters } from "@/app/data/solAllData";
+
+const SolPage = () => {
+  return (
+    <CharacterSelectionTemplate
+      characters={solCharacters}
+      initialSelectedCharacter={solCharacters[0]?.id}
+    />
+  );
 };
 
-export default SolanaPage;
+export default SolPage;
