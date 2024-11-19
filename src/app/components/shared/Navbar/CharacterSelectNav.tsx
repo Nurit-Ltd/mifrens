@@ -11,11 +11,11 @@ const CharacterSelectNav = () => {
         </h4>
       </div>
       <div className="flex items-center gap-[9px]">
-        <div className="w-[97px] h-[22px] pl-1 py-1 pr-2 bg-gradient-to-r from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center gap-1">
+        <div className="w-[97px] h-[22px] pl-1 py-1 pr-2 bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center gap-1">
           <Image src={coin} alt="coin" />
           <h5 className="text-xs">0</h5>
         </div>
-        <button className="w-[22px] h-[22px] bg-gradient-to-r from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center">
+        <button className="w-[22px] h-[22px] bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center">
           <Image src={menuBar} alt="menuBar" />
         </button>
       </div>
