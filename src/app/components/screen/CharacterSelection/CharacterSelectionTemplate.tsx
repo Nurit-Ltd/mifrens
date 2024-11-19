@@ -101,7 +101,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </h4>
       </div>
       <div className="absolute top-[83px] right-6 z-30">
-        <div className="w-[228px] p-3 rounded-tr border-30-0-30-white coin-nav bg-[#293557]/[30%] relative">
+        <div className="w-[228px] p-3 rounded border-30-0-30-white coin-nav bg-[#293557]/[30%] relative">
           {characters
             .filter((char) => char.id === selectedCharacter)
             .map((character) => (

@@ -49,6 +49,7 @@ const config: Config = {
           "border-image-source":
             "linear-gradient(111.93deg, rgba(255, 255, 255, 0.3) 10.34%, rgba(255, 255, 255, 0) 50.73%, rgba(255, 255, 255, 0.3) 85.83%)",
           "border-image-slice": "1",
+          borderRadius: "4px",
         },
         ".border-51-0-51-white": {
           border: "0.5px solid",
