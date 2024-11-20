@@ -1,11 +1,15 @@
+"use client";
 import Image from "next/image";
+import { useState } from "react";
 import coin from "../../../../assets/character-select/f-coin.svg";
 import menuBar from "../../../../assets/character-select/menubar.svg";
 import navClinton from "../../../../assets/home/nav-avatar.svg";
 import notification from "../../../../assets/home/notification.svg";
 import rankStar from "../../../../assets/home/rank-star.svg";
+import NavModal from "./NavModal";
 
 const HomeNav = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <nav className="w-full px-8 pt-[10.86px] pb-1 h-[51.86px] flex items-start justify-between">
       <div className="flex items-center w-[105px] h-[37px]">
@@ -35,10 +39,14 @@ const HomeNav = () => {
         <button className="w-[22px] h-[22px] bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center">
           <Image src={notification} alt="notification" />
         </button>
-        <button className="w-[22px] h-[22px] bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center">
+        <button
+          onClick={() => setIsMenuOpen(true)}
+          className="w-[22px] h-[22px] bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center justify-center"
+        >
           <Image src={menuBar} alt="menuBar" />
         </button>
       </div>
+      {isMenuOpen && <NavModal onClose={() => setIsMenuOpen(false)} />}
     </nav>
   );
 };

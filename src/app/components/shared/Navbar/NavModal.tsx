@@ -1,10 +1,9 @@
 import Image from "next/image";
 import React, { useState } from "react";
 import close from "../../../../assets/character-select/close.svg";
-import {
-  default as musicIcon,
-  default as soundIcon,
-} from "../../../../assets/sound-icon.svg";
+import musicIcon from "../../../../assets/music-icon.svg";
+import soundIcon from "../../../../assets/sound-icon.svg";
+import storyIcon from "../../../../assets/story-icon.svg";
 
 interface ModalProps {
   onClose: () => void;
@@ -14,6 +13,7 @@ interface ModalProps {
 const toggleItems = [
   { id: "sound", label: "Sound", defaultState: true, icon: soundIcon },
   { id: "music", label: "Music", defaultState: true, icon: musicIcon },
+  { id: "story", label: "STORY", defaultState: true, icon: storyIcon },
 ];
 
 const NavModal: React.FC<ModalProps> = ({ onClose }) => {
@@ -45,18 +45,12 @@ const NavModal: React.FC<ModalProps> = ({ onClose }) => {
                   key={toggle.id}
                   className="flex items-center justify-between"
                 >
-                  <div className="flex items-center gap-3">
-                    {/* Icon */}
-                    {item && (
-                      <Image
-                        src={item.icon}
-                        alt={item.label}
-                        width={24}
-                        height={24}
-                      />
-                    )}
-                    {/* Label */}
-                    <h5>{item?.label}</h5>
+                  <div className="flex items-center gap-9">
+                    {item && <Image src={item.icon} alt={item.label} />}
+
+                    <h5 className="text-xs uppercase font-medium text-[#C5C9D1]">
+                      {item?.label}
+                    </h5>
                   </div>
                   {/* Toggle Switch */}
                   <div
