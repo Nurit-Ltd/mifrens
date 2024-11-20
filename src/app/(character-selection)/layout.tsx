@@ -34,7 +34,7 @@ export default function CharacterLayout({
                   }`}
                 >
                   <div
-                    className={`w-[70px] h-[28px] rounded-sm absolute top-[.5px] left-[.5px] right-[.5px] bottom-[.5px] flex items-center justify-center gap-1 font-medium text-sm uppercase cursor-pointer z-30 ${
+                    className={`w-[70px] h-[28px] rounded-sm absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex items-center justify-center gap-1 font-medium text-sm uppercase cursor-pointer z-30 ${
                       isActive(link.path) ? "active-bg-tab" : "bg-[#0f1523]"
                     }`}
                   >

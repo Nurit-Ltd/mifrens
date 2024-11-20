@@ -104,18 +104,27 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
       </div>
 
       {/* Info Details border-51-0-51-white */}
-      <div className="absolute top-[61px] left-[567.93px] h-6 px-2 pt-1 pb-[2px] border-[.5px] border-white/[51%] info-div coin-nav rounded-tl rounded-tr">
-        <h4 className="text-xs font-medium tracking-[-1%] text-[#C4D030]">
-          Info
-        </h4>
+      <div className="absolute top-[61px] left-[567.93px] w-[38px] h-6 rounded-tl rounded-tr info-main">
+        <div className="relative w-[38px] h-[26px]">
+          <div
+            id="2nd-absolute"
+            className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[37px] h-[25px] px-2 pt-1 pb-[2px] info-div coin-nav rounded-tl rounded-tr"
+          >
+            <h4 className="text-xs font-medium tracking-[-1%] text-[#C4D030]">
+              Info
+            </h4>
+          </div>
+        </div>
       </div>
       <div className="absolute top-[83px] right-6 z-30">
-        <div className="w-[228px] p-3 rounded border-30-0-30-white coin-nav bg-[#293557]/[30%] relative">
-          {characters
-            .filter((char) => char.id === selectedCharacter)
-            .map((character) => (
-              <InfoDetailsCard key={character.id} character={character} />
-            ))}
+        <div className="w-[228px] h-[191px] rounded info-details-main  relative">
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[226.5px] h-[189.5px] p-3 rounded coin-nav bg-[#182136]">
+            {characters
+              .filter((char) => char.id === selectedCharacter)
+              .map((character) => (
+                <InfoDetailsCard key={character.id} character={character} />
+              ))}
+          </div>
         </div>
       </div>
 
