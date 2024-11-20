@@ -50,7 +50,7 @@ const Homepage = () => {
         </div>
         {/* all details */}
         <div className="w-[334px] h-[206px] absolute left-[446px] top-[113px] space-y-2.5">
-          <div className="w-[334px] h-[70px] bg-[url('/battle-now.svg')] pl-[14px] py-[14px] border border-white/[30%] flex items-center gap-2.5 rounded">
+          <button className="w-[334px] h-[70px] bg-[url('/battle-now.svg')] pl-[14px] py-[14px] border border-white/[30%] flex items-center gap-2.5 rounded">
             <div className="w-11 h-11 relative">
               <div className="w-11 h-11 absolute top-0 left-0 right-0">
                 <Image src={bShadow} alt="bShadow" className="w-full h-full" />
@@ -59,43 +59,43 @@ const Homepage = () => {
               <Image src={nife} alt="nife" className="w-full h-full" />
             </div>
             <div>
-              <h4 className="text-sm font-semibold text-[#C9D15E]">
+              <h4 className="text-sm text-start font-semibold text-[#C9D15E]">
                 Battle Now
               </h4>
               <h5 className="text-[10px] text-[#C5C9D1] tracking-[-1%]">
                 Access quick PvP matches
               </h5>
             </div>
-          </div>
+          </button>
           <div className="w-[334px] h-[70px] match-detail rounded relative z-10">
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] pt-[14px]">
-              Tournaments
-            </div>
+            <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] pt-[14px]">
+              asd
+            </button>
           </div>
           <div className="flex items-center gap-2.5">
             <div className="w-[104.67px] h-[46px] match-detail rounded relative z-10">
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
+              <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
                 <Image src={shop} alt="shop" />
                 <h5 className="text-[10px] text-white text-center tracking-[-1%]">
                   Shop
                 </h5>
-              </div>
+              </button>
             </div>
             <div className="w-[104.67px] h-[46px] match-detail rounded relative z-10">
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
+              <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
                 <Image src={Leaderboard} alt="Leaderboard" />
                 <h5 className="text-[10px] text-white text-center tracking-[-1%]">
                   Leaderboard
                 </h5>
-              </div>
+              </button>
             </div>
             <div className="w-[104.67px] h-[46px] match-detail rounded relative z-10">
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-[2px] items-center justify-center">
+              <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-[2px] items-center justify-center">
                 <Image src={Community} alt="Community" />
                 <h5 className="text-[10px] text-white text-center tracking-[-1%]">
                   Community
                 </h5>
-              </div>
+              </button>
             </div>
           </div>
         </div>
