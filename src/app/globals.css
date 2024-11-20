@@ -194,3 +194,19 @@ body {
   background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #c4d030 100%);
   box-shadow: 0px 1.69px 0px 0px #eaf46b inset;
 }
+
+/* -------home start-------- */
+
+.from-categories {
+  background: linear-gradient(
+      0deg,
+      rgba(41, 53, 87, 0.5),
+      rgba(41, 53, 87, 0.5)
+    ),
+    linear-gradient(
+      265.23deg,
+      rgba(89, 168, 216, 0.15) 3.85%,
+      rgba(23, 87, 119, 0.15) 100%
+    );
+  backdrop-filter: blur(16.700000762939453px);
+}
