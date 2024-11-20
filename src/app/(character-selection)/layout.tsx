@@ -27,14 +27,20 @@ export default function CharacterLayout({
                 <Link
                   key={link.path}
                   href={link.path}
-                  className={`w-[71px] h-[29px] flex items-center justify-center gap-1 font-medium text-sm uppercase cursor-pointer rounded-sm ${
+                  className={`w-[71px] h-[29px] rounded-sm relative ${
                     isActive(link.path)
-                      ? "active-bg-tab gradient-active-tab text-[#C9D15E]"
-                      : "bg-[#293557]/[20%] border-gradient-custom text-white"
+                      ? "tab-active-main text-[#C9D15E]"
+                      : "tab-normal-main text-white"
                   }`}
                 >
-                  <Image src={link.icon} alt={`${link.label} Icon`} />{" "}
-                  {link.label}
+                  <div
+                    className={`w-[70px] h-[28px] rounded-sm absolute top-[.5px] left-[.5px] right-[.5px] bottom-[.5px] flex items-center justify-center gap-1 font-medium text-sm uppercase cursor-pointer z-30 ${
+                      isActive(link.path) ? "active-bg-tab" : "bg-[#0f1523]"
+                    }`}
+                  >
+                    <Image src={link.icon} alt={`${link.label} Icon`} />{" "}
+                    {link.label}
+                  </div>
                 </Link>
               ))}
             </div>
