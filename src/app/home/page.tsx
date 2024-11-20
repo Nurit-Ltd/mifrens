@@ -6,6 +6,7 @@ import Community from "../../assets/home/community.svg";
 import Leaderboard from "../../assets/home/leader-board.svg";
 import sectionIcon from "../../assets/home/section-home.svg";
 import shop from "../../assets/home/shop.svg";
+import DailyClaims from "../components/screen/Home/DailyClaims";
 import HomeNav from "../components/shared/Navbar/HomeNav";
 
 const Homepage = () => {
@@ -48,7 +49,6 @@ const Homepage = () => {
           </div>
         </div>
         {/* all details */}
-
         <div className="w-[334px] h-[206px] absolute left-[446px] top-[113px] space-y-2.5">
           <div className="w-[334px] h-[70px] bg-[url('/battle-now.svg')] pl-[14px] py-[14px] border border-white/[30%] flex items-center gap-2.5 rounded">
             <div className="w-11 h-11 relative">
@@ -98,6 +98,9 @@ const Homepage = () => {
               </div>
             </div>
           </div>
+        </div>
+        <div className="absolute top-[253px] left-[135px] z-30">
+          <DailyClaims />
         </div>
       </div>
     </div>
