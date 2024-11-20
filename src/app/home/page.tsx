@@ -6,6 +6,7 @@ import Community from "../../assets/home/community.svg";
 import Leaderboard from "../../assets/home/leader-board.svg";
 import sectionIcon from "../../assets/home/section-home.svg";
 import shop from "../../assets/home/shop.svg";
+import Tournaments from "../../assets/home/tournaments.svg";
 import DailyClaims from "../components/screen/Home/DailyClaims";
 import HomeNav from "../components/shared/Navbar/HomeNav";
 
@@ -68,8 +69,17 @@ const Homepage = () => {
             </div>
           </button>
           <div className="w-[334px] h-[70px] match-detail rounded relative z-10">
-            <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] pt-[14px]">
-              asd
+            <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] py-[14px] flex items-center gap-2.5">
+              <Image src={Tournaments} alt="Tournaments" />
+
+              <div>
+                <h4 className="text-sm text-start font-semibold text-[#C9D15E]">
+                  Tournaments
+                </h4>
+                <h5 className="text-[10px] text-[#C5C9D1] tracking-[-1%]">
+                  Enter the tournament lobby
+                </h5>
+              </div>
             </button>
           </div>
           <div className="flex items-center gap-2.5">
