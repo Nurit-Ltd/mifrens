@@ -12,14 +12,14 @@ const AllDetailsButton = () => {
     <div className="w-[334px] h-[206px] space-y-2.5">
       <button className="w-[334px] h-[70px] bg-[url('/battle-now.svg')] pl-[14px] py-[14px] border border-white/[30%] flex items-center gap-2.5 rounded">
         <div className="w-11 h-11 relative">
-          <div className="w-[44px] h-11 absolute top-0  right-0">
+          <div className="w-[44px] h-[44px] absolute top-0 left-0 right-0 bottom-0">
             <Image
               src={bShadow}
               alt="bShadow"
               className="w-full h-full object-cover"
             />
           </div>
-          <div className=" absolute top-0 left-0 right-0 bottom-0 z-20">
+          <div className="absolute top-0 left-0 right-0 bottom-0 z-20">
             <Image src={nife} alt="nife" />
           </div>
         </div>
@@ -36,7 +36,7 @@ const AllDetailsButton = () => {
       <div className="w-[334px] h-[70px] match-detail rounded relative z-10">
         <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] py-[14px] flex items-center gap-2.5">
           <div className="w-[42px] h-[42px] relative">
-            <div className="w-[42px] h-[42px] absolute top-0  right-0">
+            <div className="w-[42px] h-[42px] absolute top-0 left-0 right-0 bottom-0">
               <Image
                 src={TournamentFarm}
                 alt="TournamentFarm"
