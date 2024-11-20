@@ -49,6 +49,10 @@ const Homepage = () => {
             </div>
           </div>
         </div>
+        {/* Upgrade button */}
+        <div className=" absolute top-[127px] left-[58px]">
+          <button className="w-[70px] h-[28px] upgrade-button">Upgrade</button>
+        </div>
         {/* all details */}
         <div className="w-[334px] h-[206px] absolute left-[446px] top-[113px] space-y-2.5">
           <button className="w-[334px] h-[70px] bg-[url('/battle-now.svg')] pl-[14px] py-[14px] border border-white/[30%] flex items-center gap-2.5 rounded">

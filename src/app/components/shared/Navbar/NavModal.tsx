@@ -32,8 +32,8 @@ const NavModal: React.FC<ModalProps> = ({ onClose }) => {
 
   return (
     <div className="fixed inset-0 bg-[#050A1CD4] flex items-center justify-center z-40">
-      <div className="w-[390px] h-[285px] bg-[#121C38]/[50%] confirm-modal relative">
-        <div className="w-full h-9 rounded-tl-lg rounded-tr-lg flex items-center justify-center confirm-header bg-[#0E1E3E]">
+      <div className="w-[390px] h-[285px] bg-[#121C38]/[50%] border-[0.5px] border-white/[12%] confirm-modal relative">
+        <div className="w-full h-9 rounded-tl-lg rounded-tr-lg flex items-center justify-center confirm-header bg-[#0E1E3E] border-t-[.8px] border-b-[.8px] border-white/[21%]">
           <h3 className="text-lg font-semibold text-[#C5C9D1]">MENU</h3>
         </div>
         <div className="pl-[31px] pt-6">

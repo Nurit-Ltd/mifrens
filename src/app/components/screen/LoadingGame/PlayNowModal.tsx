@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import crownTwo from "../../../../assets/crown-big.svg";
-import crown from "../../../../assets/crown.svg";
+import crownMain from "../../../../assets/crown-big.svg";
+import crownFrame from "../../../../assets/crown-frame.svg";
 import frameDots from "../../../../assets/dots-frame.svg";
 import bgForest from "../../../../assets/modal-bg-forest.svg";
+import shadowCrown from "../../../../assets/shadow-crown.svg";
 
 const PlayNowModal = () => {
   const [currentStep, setCurrentStep] = useState<"story" | "note">("story");
@@ -28,13 +29,28 @@ const PlayNowModal = () => {
             className="relative z-20 pt-[52px] pl-[87px] flex gap-5"
           >
             <div className="w-[204px] h-[271px] rounded p-1 bg-[#29355733]/[20%] frame-shape relative">
-              <Image src={crown} alt="crown" className="w-full h-full" />
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px]">
-                <Image
-                  src={crownTwo}
-                  alt="crownTwo"
-                  className="w-full h-full"
-                />
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[194px] h-[258.16px] pointer-events-none">
+                <div className="relative">
+                  <Image
+                    src={crownFrame}
+                    alt="crownFrame"
+                    className="w-full h-full"
+                  />
+                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px] z-30 pointer-events-none">
+                    <Image
+                      src={crownMain}
+                      alt="crownMain"
+                      className="w-full h-full"
+                    />
+                  </div>
+                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[194px] h-[245px] pointer-events-none">
+                    <Image
+                      src={shadowCrown}
+                      alt="shadowCrown"
+                      className="w-full h-full"
+                    />
+                  </div>
+                </div>
               </div>
             </div>
             <div>
