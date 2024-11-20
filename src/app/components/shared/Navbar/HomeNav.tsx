@@ -15,7 +15,7 @@ const HomeNav = () => {
       <div className="flex items-center w-[105px] h-[37px]">
         <div className="z-20 relative">
           <Image src={navClinton} alt="navClinton" className="h-[37.5px]" />
-          <div className="absolute bottom-[-8px] left-[-12px]">
+          <div className="absolute bottom-[-8px] left-[-12px] pointer-events-none">
             <Image src={rankStar} alt="rankStar" />
           </div>
         </div>
