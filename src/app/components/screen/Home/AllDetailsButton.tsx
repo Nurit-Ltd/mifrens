@@ -1,7 +1,7 @@
 import Image from "next/image";
-import bShadow from "../../../../assets/home/battle-shadow.svg";
 import nife from "../../../../assets/home/battleknife.svg";
 import Community from "../../../../assets/home/community.svg";
+import bShadow from "../../../../assets/home/frame-battle.png";
 import TournamentFarm from "../../../../assets/home/frame-for.png";
 import Leaderboard from "../../../../assets/home/leader-board.svg";
 import shop from "../../../../assets/home/shop.svg";
@@ -11,16 +11,19 @@ const AllDetailsButton = () => {
   return (
     <div className="w-[334px] h-[206px] space-y-2.5">
       <button className="w-[334px] h-[70px] bg-[url('/battle-now.svg')] pl-[14px] py-[14px] border border-white/[30%] flex items-center gap-2.5 rounded">
-        <div className="w-11 h-11 relative">
-          <div className="w-[44px] h-[44px] absolute top-0 left-0 right-0 bottom-0">
+        <div className="w-[42px] h-[60px] flex justify-center items-center relative">
+          <div className="w-[44px] h-[60px] absolute top-0 left-0 right-0 bottom-0 z-10">
             <Image
               src={bShadow}
               alt="bShadow"
-              className="w-full h-full object-cover"
+              className="w-[44px] h-[60px] object-cover"
             />
           </div>
-          <div className="absolute top-0 left-0 right-0 bottom-0 z-20">
-            <Image src={nife} alt="nife" />
+          <div
+            id="trop"
+            className="absolute top-1/2 left-0 right-0 -translate-y-1/2 z-20"
+          >
+            <Image src={nife} alt="nife" className="w-[40px] h-[40px]" />
           </div>
         </div>
 
