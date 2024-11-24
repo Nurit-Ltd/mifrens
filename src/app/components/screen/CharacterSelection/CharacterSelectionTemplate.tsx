@@ -49,7 +49,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
       <div className="w-[348px] h-[302px] relative">
         {/* Character Name */}
         <div className="flex items-center justify-center">
-          <div className="w-[188px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
+          <div className="w-[188px] h-[29px] px-2 story-shapes flex items-center justify-center relative z-30">
             <h4 className="text-xs font-medium tracking-[6%] text-center text-white">
               {selectedCharacterData?.name}
             </h4>

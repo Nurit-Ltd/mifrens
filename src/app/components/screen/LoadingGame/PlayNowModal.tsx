@@ -24,11 +24,8 @@ const PlayNowModal = () => {
       <div className="w-[812px] h-[375px] bg-[#081626] relative">
         {/* Show Story Part */}
         {currentStep === "story" && (
-          <div
-            id="story-part"
-            className="relative z-20 pt-[52px] pl-[87px] flex gap-5"
-          >
-            <div className="w-[204px] h-[271px] rounded p-1 bg-[#29355733]/[20%] frame-shape relative">
+          <div className="relative z-20 pt-[52px] pl-[87px] flex gap-5">
+            <div className="w-[204px] h-[271px] rounded p-1 bg-[#29355733]/[20%] frame-shape relative animate-zoomInBottom">
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[194px] h-[258.16px] pointer-events-none">
                 <div className="relative">
                   <Image
@@ -36,11 +33,11 @@ const PlayNowModal = () => {
                     alt="crownFrame"
                     className="w-full h-full"
                   />
-                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px] z-30 pointer-events-none">
+                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px] z-30 pointer-events-none ">
                     <Image
                       src={crownMain}
                       alt="crownMain"
-                      className="w-full h-full"
+                      className="w-full h-full relative"
                     />
                   </div>
                   <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[194px] h-[245px] pointer-events-none">
@@ -54,6 +51,7 @@ const PlayNowModal = () => {
               </div>
             </div>
             <div>
+              {/* story part */}
               <div className="w-[396px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
                 <h4 className="text-xs font-medium tracking-[6%] text-center text-white">
                   STORY
@@ -66,7 +64,12 @@ const PlayNowModal = () => {
                   />
                 </div>
               </div>
-              <div className="mt-5 flex items-center justify-end">
+              <div
+                id="story-text-part"
+                className={`mt-5 flex items-center justify-end relative ${
+                  currentStep === "story" ? "animate-zoomInRight" : ""
+                }`}
+              >
                 <h4 className="w-[354px] text-xs leading-6 tracking-[1%] text-white/[70%]">
                   In the vast and dynamic expanse of the Cryptoverse, powerful
                   blockchains—
@@ -86,7 +89,12 @@ const PlayNowModal = () => {
 
         {/* Show Note Part */}
         {currentStep === "note" && (
-          <div id="note-part" className="relative z-20 pt-[78px]">
+          <div
+            id="note-part"
+            className={`relative z-20 pt-[78px] ${
+              currentStep === "note" ? "animate-zoomInBottom" : ""
+            }`}
+          >
             <div>
               <div className="w-full flex items-center justify-center">
                 <div className="w-[464px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
@@ -110,7 +118,7 @@ const PlayNowModal = () => {
                   Choose your blockchain, dominate the competition, and earn
                   rewards ? {""}
                 </h4>
-                <h4 className="text-white/[70%] font-bold tracking-[1%] leading-8 text-center">
+                <h4 className="text-white/[70%] font-semibold tracking-[1%] leading-8 text-center">
                   Once you select a character you can’t change it.
                 </h4>
               </div>

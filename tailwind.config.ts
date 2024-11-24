@@ -25,6 +25,32 @@ const config: Config = {
       borderWidth: {
         "0.5": "0.5px",
       },
+      keyframes: {
+        zoomInRight: {
+          "0%": {
+            opacity: "0",
+            transform: "scale(0.9) translateX(20%)",
+          },
+          "100%": {
+            opacity: "1",
+            transform: "scale(1) translateX(0)",
+          },
+        },
+        zoomInBottom: {
+          "0%": {
+            opacity: "0",
+            transform: "scale(0.9) translateY(20%)",
+          },
+          "100%": {
+            opacity: "1",
+            transform: "scale(1) translateY(0)",
+          },
+        },
+      },
+      animation: {
+        zoomInRight: "zoomInRight 0.8s ease-in-out forwards",
+        zoomInBottom: "zoomInBottom 0.8s ease-in-out forwards",
+      },
     },
   },
   plugins: [
