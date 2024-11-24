@@ -2,9 +2,9 @@ import Image from "next/image";
 import bShadow from "../../../../assets/home/battle-shadow.svg";
 import nife from "../../../../assets/home/battleknife.svg";
 import Community from "../../../../assets/home/community.svg";
+import TournamentFarm from "../../../../assets/home/frame-for.png";
 import Leaderboard from "../../../../assets/home/leader-board.svg";
 import shop from "../../../../assets/home/shop.svg";
-import TournamentFarm from "../../../../assets/home/tournament-frame-shadow.svg";
 import Tournaments from "../../../../assets/home/tournaments.svg";
 
 const AllDetailsButton = () => {
@@ -35,16 +35,26 @@ const AllDetailsButton = () => {
       </button>
       <div className="w-[334px] h-[70px] match-detail rounded relative z-10">
         <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] py-[14px] flex items-center gap-2.5">
-          <div className="w-[42px] h-[42px] relative">
-            <div className="w-[42px] h-[42px] absolute top-0 left-0 right-0 bottom-0">
+          <div
+            id="main-border"
+            className="w-[42px] h-[60px] flex justify-center items-center relative"
+          >
+            <div className="w-[42px] h-[60px] absolute top-0 left-0 right-0 bottom-0">
               <Image
                 src={TournamentFarm}
                 alt="TournamentFarm"
-                className="w-full h-full object-cover"
+                className="w-[42px] h-[60px] object-cover"
               />
             </div>
-            <div className=" absolute top-0 left-0 right-0 bottom-0 z-20">
-              <Image src={Tournaments} alt="Tournaments" />
+            <div
+              id="trop"
+              className="absolute top-1/2 left-0 right-0 -translate-y-1/2 z-20"
+            >
+              <Image
+                src={Tournaments}
+                alt="Tournaments"
+                className="w-[40px] h-[40px]"
+              />
             </div>
           </div>
 
