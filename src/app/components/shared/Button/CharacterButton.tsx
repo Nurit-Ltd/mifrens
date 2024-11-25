@@ -9,7 +9,24 @@ import topLeft from "../../../../assets/character-select/top-left-tri.svg";
 import topRightColor from "../../../../assets/character-select/top-right-color-tri.svg";
 import topRight from "../../../../assets/character-select/top-right-tri.svg";
 
-const CharacterButton = ({ character, selectedCharacter, onClick }) => {
+// Define the structure of the character object
+interface Character {
+  id: string;
+  smImage: string;
+}
+
+// Define props for the CharacterButton component
+interface CharacterButtonProps {
+  character: Character;
+  selectedCharacter: string | undefined;
+  onClick: (id: string) => void;
+}
+
+const CharacterButton = ({
+  character,
+  selectedCharacter,
+  onClick,
+}: CharacterButtonProps) => {
   const isSelected = selectedCharacter === character.id;
 
   return (
@@ -59,7 +76,7 @@ const CharacterButton = ({ character, selectedCharacter, onClick }) => {
         )}
       </div>
       <div className="absolute bottom-0 z-20">
-        <Image src={character.smImage} alt="character" />
+        <Image src={character.smImage || ""} alt="character" />
       </div>
       {isSelected ? (
         <div className="absolute bottom-0 z-10">

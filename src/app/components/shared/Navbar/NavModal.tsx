@@ -9,17 +9,29 @@ interface ModalProps {
   onClose: () => void;
 }
 
+interface toggleItem {
+  id: string;
+  label: string;
+  state: boolean;
+  icon: string;
+}
+
 // Define toggle items dynamically with icons
-const toggleItems = [
-  { id: "sound", label: "Sound", defaultState: true, icon: soundIcon },
-  { id: "music", label: "Music", defaultState: true, icon: musicIcon },
-  { id: "story", label: "STORY", defaultState: true, icon: storyIcon },
+const toggleItems: toggleItem[] = [
+  { id: "sound", label: "Sound", state: true, icon: soundIcon },
+  { id: "music", label: "Music", state: true, icon: musicIcon },
+  { id: "story", label: "STORY", state: true, icon: storyIcon },
 ];
 
 const NavModal: React.FC<ModalProps> = ({ onClose }) => {
   // Manage state for each toggle using an array of objects
-  const [toggles, setToggles] = useState(
-    toggleItems.map((item) => ({ id: item.id, state: item.defaultState }))
+  const [toggles, setToggles] = useState<toggleItem[]>(
+    toggleItems.map((item) => ({
+      label: "",
+      icon: "",
+      id: item.id,
+      state: item.state,
+    }))
   );
 
   const handleToggle = (id: string) => {

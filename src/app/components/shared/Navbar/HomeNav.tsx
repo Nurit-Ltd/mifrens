@@ -10,7 +10,7 @@ import rankStar from "../../../../assets/home/rank-star.svg";
 import NavModal from "./NavModal";
 
 const HomeNav = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
   return (
     <nav className="w-full px-8 pt-[10.86px] pb-1 h-[51.86px] flex items-start justify-between">
       <Link href={"#"} className="flex items-center w-[105px] h-[37px] z-20">

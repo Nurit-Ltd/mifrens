@@ -3,14 +3,19 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import claimCoin from "../../../../assets/home/claim-coin.svg";
 
+interface buttonStyle {
+  background: string;
+  boxShadow: string;
+}
+
 const DailyClaims = () => {
-  const [progress, setProgress] = useState(0);
-  const [buttonText, setButtonText] = useState("6:00:00");
-  const [buttonStyle, setButtonStyle] = useState({
+  const [progress, setProgress] = useState<number>(0);
+  const [buttonText, setButtonText] = useState<string>("6:00:00");
+  const [buttonStyle, setButtonStyle] = useState<buttonStyle>({
     background: "#4B5111",
     boxShadow: "none",
   });
-  const [textColor, setTextColor] = useState("text-[#C5C9D1]");
+  const [textColor, setTextColor] = useState<string>("text-[#C5C9D1]");
 
   const updateTime = (secondsLeft: number) => {
     const hours = Math.floor(secondsLeft / 3600);

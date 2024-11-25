@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useState } from "react"; // Import the type from the centralized file
 
 // Assets
 import light from "../../../../assets/character-select/light.svg";
@@ -12,14 +12,24 @@ import CharacterButton from "../../shared/Button/CharacterButton";
 import ConfirmationModal from "./ConfirmationModal";
 import InfoDetailsCard from "./InfoDetails/InfoDetailsCard";
 
-// Types
-interface Character {
+// types.ts
+export interface Weapon {
+  name: string;
+  image: string; // StaticImport if using Next.js images
+}
+
+export interface Character {
   id: string;
   name: string;
+  info: string;
   image: string;
+  smImage: string;
+  traits: string[];
+  weapon: Weapon;
   [key: string]: unknown;
 }
 
+// Types
 interface CharacterSelectionTemplateProps {
   characters: Character[];
   initialSelectedCharacter?: string;
@@ -30,12 +40,12 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
   characters,
   initialSelectedCharacter,
 }) => {
-  const [selectedCharacter, setSelectedCharacter] = useState(
-    initialSelectedCharacter || characters[0]?.id
-  );
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [selectedCharacter, setSelectedCharacter] = useState<
+    string | undefined
+  >(initialSelectedCharacter || characters[0]?.id);
+  const [isModalOpen, setIsModalOpen] = useState<boolean>(false);
 
-  const selectedCharacterData = characters.find(
+  const selectedCharacterData: Character | undefined = characters?.find(
     (char) => char.id === selectedCharacter
   );
 
@@ -43,6 +53,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
     // Navigate to the next route
     window.location.href = "./home";
   };
+
   return (
     <div className="w-full h-full">
       {/* Character Display */}
@@ -64,7 +75,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </div>
         {/* Character Image */}
         <div className="absolute bottom-0 top-[18px] left-1/2 transform -translate-x-1/2 z-30">
-          <Image src={selectedCharacterData?.image} alt={selectedCharacter} />
+          <Image src={selectedCharacterData?.image || ""} alt={"image"} />
         </div>
         {/* Slab and Shadow */}
         <div className="absolute bottom-3 left-1/2 transform -translate-x-1/2 z-10">

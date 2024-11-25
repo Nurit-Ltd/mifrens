@@ -1,6 +1,27 @@
 import Image from "next/image";
 
-const InfoDetailsCard = ({ character }) => {
+// Define the Weapon type
+interface Weapon {
+  name: string;
+  image: string; // or StaticImport if you're using Next.js images
+}
+
+// Define the Character type, including the weapon property
+interface Character {
+  id: string;
+  name: string;
+  image: string;
+  info: string; // assuming info is a string based on your JSX usage
+  traits: string[]; // assuming traits is an array of strings
+  weapon: Weapon; // weapon property, correctly typed
+}
+
+// Props type for the InfoDetailsCard component
+interface InfoDetailsCardProps {
+  character: Character;
+}
+
+const InfoDetailsCard = ({ character }: InfoDetailsCardProps) => {
   return (
     <div className="space-y-2.5">
       {/* Info */}

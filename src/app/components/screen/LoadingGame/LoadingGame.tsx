@@ -6,9 +6,9 @@ import loadingImage from "../../../../assets/loading-bg.svg";
 import PlayNowModal from "./PlayNowModal";
 
 const LoadingGame = () => {
-  const [loading, setLoading] = useState(true);
-  const [progress, setProgress] = useState(0);
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [loading, setLoading] = useState<boolean>(true);
+  const [progress, setProgress] = useState<number>(0);
+  const [isModalOpen, setIsModalOpen] = useState<boolean>(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
