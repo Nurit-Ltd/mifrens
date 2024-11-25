@@ -68,13 +68,13 @@ const PlayNowModal = () => {
                   In the vast and dynamic expanse of the Cryptoverse, powerful
                   blockchains—
                   <span className="font-bold text-white">
-                    Ethereum, Solana, Binance Smart Chain (BSC), TON
-                  </span>
-                  , and more—are gearing up for an epic confrontation. An
-                  ancient prophecy has foretold the emergence of the legendary
-                  Bull Crown, an artifact that bestows unparalleled power,
-                  prestige, and untold riches upon the blockchain that claims
-                  it.
+                    Ethereum, Solana, Binance Smart Chain (BSC), TON,
+                  </span>{" "}
+                  and <span className="font-bold">more</span>—are gearing up for
+                  an epic confrontation. An ancient prophecy has foretold the
+                  emergence of the legendary Bull Crown, an artifact that
+                  bestows unparalleled power, prestige, and untold riches upon
+                  the blockchain that claims it.
                 </h4>
               </div>
             </div>
