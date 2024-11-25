@@ -24,8 +24,8 @@ const PlayNowModal = () => {
       <div className="w-[812px] h-[375px] bg-[#081626] relative">
         {/* Show Story Part */}
         {currentStep === "story" && (
-          <div className="relative z-20 pt-[52px] pl-[87px] flex gap-5">
-            <div className="w-[204px] h-[271px] rounded p-1 bg-[#29355733]/[20%] frame-shape relative animate-zoomInBottom">
+          <div className="relative z-20 pt-[52px] pl-[87px] flex gap-5 ">
+            <div className="w-[204px] h-[271px] border-[.5px] border-white/[20%] rounded p-1 bg-[#29355733]/[20%] frame-shape relative animate-zoomInBottom">
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[194px] h-[258.16px] pointer-events-none">
                 <div className="relative">
                   <Image
@@ -33,7 +33,7 @@ const PlayNowModal = () => {
                     alt="crownFrame"
                     className="w-full h-full"
                   />
-                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px] z-30 pointer-events-none ">
+                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px] z-40 pointer-events-none ">
                     <Image
                       src={crownMain}
                       alt="crownMain"
@@ -80,7 +80,13 @@ const PlayNowModal = () => {
             </div>
           </div>
         )}
-
+        <div className="absolute top-0 left-0 w-[500px] h-full pointer-events-none z-10">
+          <Image
+            src={shadowCrown}
+            alt="shadowCrown"
+            className="w-full h-full"
+          />
+        </div>
         {/* Show Note Part */}
         {currentStep === "note" && (
           <div
@@ -120,13 +126,6 @@ const PlayNowModal = () => {
           </div>
         )}
 
-        <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
-          <Image
-            src={shadowCrown}
-            alt="shadowCrown"
-            className="w-full h-full"
-          />
-        </div>
         {/* Next Button */}
         <div className="absolute bottom-6 right-7 flex items-center justify-end">
           <button

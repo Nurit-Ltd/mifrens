@@ -15,7 +15,7 @@ const Homepage = () => {
         <HomeNav />
         {/* character image */}
         <div className=" absolute top-0 left-[138px] pointer-events-none z-40">
-          <Image src={characterBig} alt="characterBig" className="" />
+          <Image src={characterBig} alt="characterBig" />
         </div>
         {/* from categories */}
         <div className="absolute top-[75px] left-[34.67px]  from-categories rounded z-30">
@@ -67,7 +67,7 @@ const Homepage = () => {
           <AllDetailsButton />
         </div>
 
-        <div className="absolute top-[253px] left-[135px] z-50">
+        <div className="absolute top-[253px] left-[135px] z-40">
           <DailyClaims />
         </div>
       </div>
