@@ -8,7 +8,7 @@ const InfoDetailsCard = ({ character }) => {
 
       {/* Traits */}
       <div className="space-y-[2px]">
-        <h5 className="text-[8px] text-[#C5C9D1] tracking-[-1%] uppercase">
+        <h5 className="text-[8px] text-white/[50%]  tracking-[-1%] uppercase">
           TRAITS
         </h5>
         <div className="grid grid-cols-2 gap-2.5">
