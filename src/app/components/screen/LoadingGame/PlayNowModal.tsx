@@ -80,13 +80,15 @@ const PlayNowModal = () => {
             </div>
           </div>
         )}
-        <div className="absolute top-0 left-0 w-[500px] h-full pointer-events-none z-10">
-          <Image
-            src={shadowCrown}
-            alt="shadowCrown"
-            className="w-full h-full"
-          />
-        </div>
+        {currentStep === "story" && (
+          <div className="absolute top-0 left-0 w-[500px] h-full pointer-events-none z-10">
+            <Image
+              src={shadowCrown}
+              alt="shadowCrown"
+              className="w-full h-full"
+            />
+          </div>
+        )}
         {/* Show Note Part */}
         {currentStep === "note" && (
           <div
