@@ -2,6 +2,7 @@ import Image from "next/image";
 import buttonShapes from "../../assets/home/button-shape.svg";
 import characterBig from "../../assets/home/character-big.svg";
 import sectionIcon from "../../assets/home/section-home.svg";
+import splashScreen from "../../assets/home/splash-screen.svg";
 import AllDetailsButton from "../components/screen/Home/AllDetailsButton";
 import DailyClaims from "../components/screen/Home/DailyClaims";
 import HomeNav from "../components/shared/Navbar/HomeNav";
@@ -12,12 +13,12 @@ const Homepage = () => {
       <div className="w-[812px] h-[375px] bg-[url('/home-bg-forest.svg')] bg-[#081626] text-white relative">
         <HomeNav />
         {/* character image */}
-        <div className=" absolute top-0 left-[138px] pointer-events-none z-20">
+        <div className=" absolute top-0 left-[138px] pointer-events-none z-30">
           <Image src={characterBig} alt="characterBig" className="" />
         </div>
         {/* from categories */}
-        <div className="absolute top-[75px] left-[34.67px]  from-categories rounded">
-          <div className="w-[196px] h-[52px] relative">
+        <div className="absolute top-[75px] left-[34.67px]  from-categories rounded z-20">
+          <div className="w-[196px] h-[52px] relative z-20">
             <div className="bg-[#051F45] absolute w-[52px] h-[23px] bottom-[14.5px] left-[-14.5px] -rotate-90 rounded-tl rounded-tr">
               <div className="w-[52px] h-[23px] flex items-center justify-center gap-1">
                 <Image
@@ -46,13 +47,16 @@ const Homepage = () => {
           </div>
         </div>
         {/* Upgrade button */}
-        <div className=" absolute top-[127px] left-[58px]">
+        <div className=" absolute top-[126px] left-[58px] z-20">
           <button className="w-[70px] h-[28px] upgrade-button text-[10px] text-[#E7E9EC] relative">
             Upgrade
-            <div className=" absolute bottom-[2px] left-1/2 transform -translate-x-1/2">
+            <div className="absolute bottom-[2px] left-1/2 transform -translate-x-1/2">
               <Image src={buttonShapes} alt="buttonShapes" />
             </div>
           </button>
+        </div>
+        <div className="absolute top-[49.67px] left-0 z-10">
+          <Image src={splashScreen} alt="splashScreen" />
         </div>
         {/* all details button */}
         <div className="absolute left-[446px] top-[113px]">

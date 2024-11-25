@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import coin from "../../../../assets/character-select/f-coin.svg";
 import menuBar from "../../../../assets/character-select/menubar.svg";
@@ -12,7 +13,7 @@ const HomeNav = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <nav className="w-full px-8 pt-[10.86px] pb-1 h-[51.86px] flex items-start justify-between">
-      <div className="flex items-center w-[105px] h-[37px]">
+      <Link href={"#"} className="flex items-center w-[105px] h-[37px]">
         <div className="z-20 relative">
           <Image src={navClinton} alt="navClinton" className="h-[37.5px]" />
           <div className="absolute bottom-[-8px] left-[-12px] pointer-events-none">
@@ -30,7 +31,7 @@ const HomeNav = () => {
             </div>
           </div>
         </div>
-      </div>
+      </Link>
       <div className="flex items-center gap-[9px]">
         <div className="w-[97px] h-[22px] pl-1 py-1 pr-2 bg-gradient-to-b from-[#1E54994D] to-[#0A1C334D] coin-nav border border-[#59677c] rounded flex items-center gap-1">
           <Image src={coin} alt="coin" />
