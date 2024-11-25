@@ -40,16 +40,10 @@ const PlayNowModal = () => {
                       className="w-full h-full relative"
                     />
                   </div>
-                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[194px] h-[245px] pointer-events-none">
-                    <Image
-                      src={shadowCrown}
-                      alt="shadowCrown"
-                      className="w-full h-full"
-                    />
-                  </div>
                 </div>
               </div>
             </div>
+
             <div>
               {/* story part */}
               <div className="w-[396px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
@@ -73,7 +67,7 @@ const PlayNowModal = () => {
                 <h4 className="w-[354px] text-xs leading-6 tracking-[1%] text-white/[70%]">
                   In the vast and dynamic expanse of the Cryptoverse, powerful
                   blockchains—
-                  <span className="font-bold">
+                  <span className="font-bold text-white">
                     Ethereum, Solana, Binance Smart Chain (BSC), TON
                   </span>
                   , and more—are gearing up for an epic confrontation. An
@@ -98,7 +92,7 @@ const PlayNowModal = () => {
             <div>
               <div className="w-full flex items-center justify-center">
                 <div className="w-[464px] h-[29px] px-2 story-shapes flex items-center justify-center relative">
-                  <h4 className="text-xs font-medium tracking-[6%] text-center text-white">
+                  <h4 className="text-xs font-medium tracking-[6%] text-center text-white uppercase">
                     Note
                   </h4>
                   <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
@@ -118,7 +112,7 @@ const PlayNowModal = () => {
                   Choose your blockchain, dominate the competition, and earn
                   rewards ? {""}
                 </h4>
-                <h4 className="text-white/[70%] font-semibold tracking-[1%] leading-8 text-center">
+                <h4 className="text-[#b8bdc2] font-semibold tracking-[1%] leading-8 text-center">
                   Once you select a character you can’t change it.
                 </h4>
               </div>
@@ -126,6 +120,13 @@ const PlayNowModal = () => {
           </div>
         )}
 
+        <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
+          <Image
+            src={shadowCrown}
+            alt="shadowCrown"
+            className="w-full h-full"
+          />
+        </div>
         {/* Next Button */}
         <div className="absolute bottom-6 right-7 flex items-center justify-end">
           <button
