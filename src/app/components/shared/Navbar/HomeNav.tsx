@@ -13,7 +13,7 @@ const HomeNav = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <nav className="w-full px-8 pt-[10.86px] pb-1 h-[51.86px] flex items-start justify-between">
-      <Link href={"#"} className="flex items-center w-[105px] h-[37px]">
+      <Link href={"#"} className="flex items-center w-[105px] h-[37px] z-20">
         <div className="z-20 relative">
           <Image src={navClinton} alt="navClinton" className="h-[37.5px]" />
           <div className="absolute bottom-[-8px] left-[-12px] pointer-events-none">

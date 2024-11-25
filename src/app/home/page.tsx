@@ -1,4 +1,5 @@
 import Image from "next/image";
+import blurLayer from "../../assets/home/blur-layer.svg";
 import buttonShapes from "../../assets/home/button-shape.svg";
 import characterBig from "../../assets/home/character-big.svg";
 import sectionIcon from "../../assets/home/section-home.svg";
@@ -13,11 +14,11 @@ const Homepage = () => {
       <div className="w-[812px] h-[375px] bg-[url('/home-bg-forest.svg')] bg-[#081626] text-white relative">
         <HomeNav />
         {/* character image */}
-        <div className=" absolute top-0 left-[138px] pointer-events-none z-30">
+        <div className=" absolute top-0 left-[138px] pointer-events-none z-40">
           <Image src={characterBig} alt="characterBig" className="" />
         </div>
         {/* from categories */}
-        <div className="absolute top-[75px] left-[34.67px]  from-categories rounded z-20">
+        <div className="absolute top-[75px] left-[34.67px]  from-categories rounded z-30">
           <div className="w-[196px] h-[52px] relative z-20">
             <div className="bg-[#051F45] absolute w-[52px] h-[23px] bottom-[14.5px] left-[-14.5px] -rotate-90 rounded-tl rounded-tr">
               <div className="w-[52px] h-[23px] flex items-center justify-center gap-1">
@@ -47,7 +48,7 @@ const Homepage = () => {
           </div>
         </div>
         {/* Upgrade button */}
-        <div className=" absolute top-[126px] left-[58px] z-20">
+        <div className=" absolute top-[126px] left-[58px] z-30">
           <button className="w-[70px] h-[28px] upgrade-button text-[10px] text-[#E7E9EC] relative">
             Upgrade
             <div className="absolute bottom-[2px] left-1/2 transform -translate-x-1/2">
@@ -55,15 +56,18 @@ const Homepage = () => {
             </div>
           </button>
         </div>
-        <div className="absolute top-[49.67px] left-0 z-10">
+        <div className="absolute top-[49.67px] left-0 z-20">
           <Image src={splashScreen} alt="splashScreen" />
+        </div>
+        <div className="absolute top-[0px] bottom-0 left-[0px] z-10">
+          <Image src={blurLayer} alt="blurLayer" />
         </div>
         {/* all details button */}
         <div className="absolute left-[446px] top-[113px]">
           <AllDetailsButton />
         </div>
 
-        <div className="absolute top-[253px] left-[135px] z-30">
+        <div className="absolute top-[253px] left-[135px] z-50">
           <DailyClaims />
         </div>
       </div>
