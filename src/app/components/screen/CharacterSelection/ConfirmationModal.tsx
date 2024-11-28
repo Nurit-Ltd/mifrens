@@ -17,6 +17,8 @@ const ConfirmationModal: React.FC<ModalProps> = ({
 }) => {
   if (!isOpen) return null;
 
+  console.log(onConfirm);
+
   return (
     <div className="fixed inset-0 bg-[#050A1CD4] flex items-center justify-center z-40">
       <div className="w-[390px] h-[207px] bg-[#121C38]/[50%] confirm-modal relative">

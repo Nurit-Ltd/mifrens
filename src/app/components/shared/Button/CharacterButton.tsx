@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import bottomLeftColor from "../../../../assets/character-select/bottom-left-color-tri.svg";
 import bottomLeft from "../../../../assets/character-select/bottom-left-tri.svg";
 import bottomRightColor from "../../../../assets/character-select/bottom-right-color-tri.svg";
@@ -12,7 +12,7 @@ import topRight from "../../../../assets/character-select/top-right-tri.svg";
 // Define the structure of the character object
 interface Character {
   id: string;
-  smImage: string;
+  smImage: StaticImageData;
 }
 
 // Define props for the CharacterButton component
