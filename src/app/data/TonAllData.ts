@@ -2,7 +2,7 @@ import characterOne from "../../assets/character-select/characters-one.png";
 import characterSmOne from "../../assets/character-select/characters-sm-one.png";
 // import characterSmTwo from "../../assets/character-select/characters-sm-two.svg";
 // import characterTwo from "../../assets/character-select/characters-two.svg";
-import gunOne from "../../assets/character-select/gun-one.svg";
+import gunOne from "../../assets/character-select/gun-one.png";
 // import gunTwo from "../../assets/character-select/gun-two.svg";
 
 export const tonCharacters = [
