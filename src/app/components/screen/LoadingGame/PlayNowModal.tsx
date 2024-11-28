@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import crownMain from "../../../../assets/crown-big.svg";
+import crownMain from "../../../../assets/crown-big.png";
 import crownFrame from "../../../../assets/crown-frame.svg";
 import frameDots from "../../../../assets/dots-frame.svg";
 import bgForest from "../../../../assets/modal-bg-forest.svg";
@@ -33,8 +33,10 @@ const PlayNowModal = () => {
                     alt="crownFrame"
                     className="w-full h-full"
                   />
-                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168px] h-[245px] z-40 pointer-events-none ">
+                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[168.21px] h-[245.18px] z-40 pointer-events-none ">
                     <Image
+                      width={168.21}
+                      height={245.18}
                       src={crownMain}
                       alt="crownMain"
                       className="w-full h-full relative"
@@ -140,7 +142,10 @@ const PlayNowModal = () => {
 
         {/* Background Image */}
         <div className="absolute top-0 left-0 right-0 z-10">
-          <Image src={bgForest} alt="bgForest" />
+          <Image
+            src={bgForest}
+            alt="bgForest"
+          />
         </div>
       </div>
     </div>
