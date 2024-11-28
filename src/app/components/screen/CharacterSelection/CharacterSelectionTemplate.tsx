@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import { useState } from "react"; // Import the type from the centralized file
 
 // Assets
@@ -15,15 +15,15 @@ import InfoDetailsCard from "./InfoDetails/InfoDetailsCard";
 // types.ts
 export interface Weapon {
   name: string;
-  image: string; // StaticImport if using Next.js images
+  image: StaticImageData; // StaticImport if using Next.js images
 }
 
 export interface Character {
   id: string;
   name: string;
   info: string;
-  image: string;
-  smImage: string;
+  image: StaticImageData;
+  smImage: StaticImageData;
   traits: string[];
   weapon: Weapon;
   [key: string]: unknown;

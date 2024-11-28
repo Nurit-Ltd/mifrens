@@ -1,16 +1,16 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 
 // Define the Weapon type
 interface Weapon {
   name: string;
-  image: string; // or StaticImport if you're using Next.js images
+  image: StaticImageData; // or StaticImport if you're using Next.js images
 }
 
 // Define the Character type, including the weapon property
 interface Character {
   id: string;
   name: string;
-  image: string;
+  image: StaticImageData;
   info: string; // assuming info is a string based on your JSX usage
   traits: string[]; // assuming traits is an array of strings
   weapon: Weapon; // weapon property, correctly typed
