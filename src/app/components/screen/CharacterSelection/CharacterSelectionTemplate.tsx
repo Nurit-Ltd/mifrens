@@ -75,14 +75,27 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </div>
         {/* Character Image */}
         <div className="absolute bottom-0 top-[18px] left-1/2 transform -translate-x-1/2 z-30">
-          <Image src={selectedCharacterData?.image || ""} alt={"image"} />
+          <div className="w-[134px] h-[279px]">
+            <Image
+              width={134}
+              height={279}
+              src={selectedCharacterData?.image || ""}
+              alt={"image"}
+              className="w-full h-full"
+            />
+          </div>
         </div>
         {/* Slab and Shadow */}
         <div className="absolute bottom-3 left-1/2 transform -translate-x-1/2 z-10">
           <div className="relative">
-            <Image src={slab} alt="slab" />
+            <Image
+              src={slab}
+              alt="slab"
+            />
             <div className="absolute bottom-2 left-1/2 transform -translate-x-1/2">
               <Image
+                width={108}
+                height={10}
                 src={slabShadow}
                 alt="slabShadow"
                 className="w-[108px] h-full"
@@ -92,7 +105,10 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </div>
         {/* Light Effect */}
         <div className="absolute bottom-0 left-0 right-0 top-0 z-20">
-          <Image src={light} alt="light" />
+          <Image
+            src={light}
+            alt="light"
+          />
         </div>
       </div>
 
@@ -133,7 +149,10 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
             {characters
               .filter((char) => char.id === selectedCharacter)
               .map((character) => (
-                <InfoDetailsCard key={character.id} character={character} />
+                <InfoDetailsCard
+                  key={character.id}
+                  character={character}
+                />
               ))}
           </div>
         </div>
