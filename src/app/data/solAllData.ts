@@ -1,6 +1,6 @@
-import solBig3 from "../../assets/character-select/sol/sol-big-3.svg";
+import solBig3 from "../../assets/character-select/sol/sol-big-3.png";
 import solGun3 from "../../assets/character-select/sol/sol-gun-3.svg";
-import solSm3 from "../../assets/character-select/sol/sol-sm-3.svg";
+import solSm3 from "../../assets/character-select/sol/sol-sm-3.png";
 
 export const solCharacters = [
   {
