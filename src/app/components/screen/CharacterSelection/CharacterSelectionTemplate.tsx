@@ -113,9 +113,9 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
       </div>
 
       {/* Character Buttons */}
-      <div className="absolute top-[77px] left-[113px] w-[130px] md:w-[150px] h-[180px] rounded-[2.65px] button-main-div z-0">
+      <div className="absolute top-[77px] left-[113px] w-[150px] h-[180px] rounded-[2.65px] button-main-div z-0">
         <div className="relative">
-          <div className="absolute top-[.66px] left-[.66px] right-[.66px] bottom-[.66px] w-[128.68px] md:w-[148.68px] h-[178.68px] rounded-[2.65px] bg-[#162034]  px-3 py-2.5  blur-select-char-main-button !z-30">
+          <div className="absolute top-[.66px] left-[.66px] right-[.66px] bottom-[.66px] w-[148.68px] h-[178.68px] rounded-[2.65px] bg-[#162034]  px-3 py-2.5  blur-select-char-main-button !z-30">
             <div className="grid grid-cols-2 gap-y-1.5 gap-x-[10.8px]">
               {characters.map((character) => (
                 <CharacterButton
