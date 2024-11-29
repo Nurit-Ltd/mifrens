@@ -19,7 +19,7 @@ export default function CharacterLayout({
   return (
     <html lang="en">
       <body className="flex flex-col items-center justify-center min-h-screen w-screen md:w-full overflow-x-hidden">
-        <div className="w-screen md:w-[812px] h-screen md:h-[375px] bg-[url('/bg-character-select.png')] bg-cover bg-[#081626] text-white relative">
+        <div className="w-screen md:w-[812px] h-auto md:h-[375px] bg-[url('/bg-character-select.png')] bg-cover bg-[#081626] text-white relative">
           <CharacterSelectNav />
           <div className="w-full h-full md:h-[335px] flex gap-2 ">
             <div className="absolute left-9 md:left-6 top-[77px] flex flex-col gap-2">
