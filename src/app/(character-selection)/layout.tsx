@@ -19,7 +19,7 @@ export default function CharacterLayout({
   return (
     <html lang="en">
       <body className="flex flex-col items-center justify-center min-h-screen">
-        <div className="w-[812px] h-[375px] bg-[url('/bg-character-select.svg')] bg-[#081626] text-white relative">
+        <div className="w-[812px] h-[375px] bg-[url('/bg-character-select.png')] bg-contain bg-top bg-[#081626] text-white relative">
           <CharacterSelectNav />
           <div className="w-full h-[335px] flex gap-2 overflow-hidden">
             <div className="absolute  left-[24px] top-[77px] flex flex-col gap-2">
@@ -38,7 +38,10 @@ export default function CharacterLayout({
                       isActive(link.path) ? "active-bg-tab" : "bg-[#0f1523]"
                     }`}
                   >
-                    <Image src={link.icon} alt={`${link.label} Icon`} />{" "}
+                    <Image
+                      src={link.icon}
+                      alt={`${link.label} Icon`}
+                    />{" "}
                     {link.label}
                   </div>
                 </Link>
