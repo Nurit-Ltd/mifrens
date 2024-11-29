@@ -159,10 +159,10 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
       </div>
 
       {/* Next Button */}
-      <div className="absolute bottom-6 right-7">
+      <div className="absolute bottom-4 md:bottom-6 right-7">
         <button
           onClick={() => setIsModalOpen(true)}
-          className="w-[116px] h-8 next-button-character rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"
+          className="w-[116px] h-8 next-button-character rounded flex items-center justify-center font-semibold text-darkBlue relative z-20 cursor-pointer"
         >
           Next
         </button>
