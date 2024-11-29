@@ -25,17 +25,17 @@ const LoadingGame = () => {
   const openModal = () => setIsModalOpen(true);
   // const closeModal = () => setIsModalOpen(false);
   return (
-    <div className="relative flex flex-col items-center justify-center min-h-screen">
+    <div className="relative flex flex-col items-center justify-center h-screen md:min-h-screen w-screen md:w-full">
       {/* Background Image */}
       <div className="relative">
         <Image
           src={loadingImage}
           alt="Loading Background"
-          className="w-[812px] h-[375px]"
+          className="w-screen md:w-[812px] h-screen md:h-[375px] object-cover"
         />
         {/* Loading Progress Bar */}
         {loading && (
-          <div className="absolute top-[352px] left-1/2 transform -translate-x-1/2 w-[602px] h-[9.6px] bg-grayLoad rounded-sm overflow-hidden flex items-center">
+          <div className="absolute top-[85%] left-1/2 transform -translate-x-1/2 w-[85%] h-[9.6px] bg-grayLoad rounded-sm overflow-hidden flex items-center">
             <div
               className="h-[7.29px] loading-bg transition-all duration-100"
               style={{ width: `${progress}%` }}
@@ -46,13 +46,13 @@ const LoadingGame = () => {
           <div>
             <button
               onClick={openModal}
-              className="absolute top-[282px] left-1/2 transform -translate-x-1/2 p-2.5 rounded h-8 play-button flex items-center justify-center font-semibold text-darkBlue"
+              className="absolute top-[75%] left-1/2 transform -translate-x-1/2 p-2.5 rounded h-8 play-button flex items-center justify-center font-semibold text-darkBlue"
             >
               Play Now
             </button>
             <Link
               href="#"
-              className="absolute top-[340px] left-1/2 transform -translate-x-1/2 font-medium text-[13px] tracking-[-1%] text-center text-[#CFDF14] underline"
+              className="absolute top-[86%] left-1/2 transform -translate-x-1/2 font-medium text-[13px] tracking-[-1%] text-center text-[#CFDF14] underline"
             >
               Learn More
             </Link>
