@@ -10,12 +10,12 @@ import HomeNav from "../components/shared/Navbar/HomeNav";
 
 const Homepage = () => {
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen">
-      <div className="w-[812px] h-[375px] bg-[url('/home-bg-forest.svg')] bg-[#081626] text-white relative">
+    <div className="flex flex-col items-center justify-center h-screen md:min-h-screen w-screen md:w-full overflow-hidden">
+      <div className="w-screen md:w-[812px] h-screen md:h-[375px] bg-[url('/home-bg-forest.svg')] bg-[#081626] text-white relative">
         <HomeNav />
         {/* character image */}
         <div className=" absolute top-0 left-[138px] pointer-events-none z-40">
-          <div className="w-[234px] h-[375px]">
+          <div className="w-[234px] md:h-[375px]">
             <Image
               width={234}
               height={375}
@@ -80,11 +80,11 @@ const Homepage = () => {
           />
         </div>
         {/* all details button */}
-        <div className="absolute left-[446px] top-[113px]">
+        <div className="absolute right-0 top-[23%] md:right-8 md:top-[113px] scale-[80%] md:scale-100">
           <AllDetailsButton />
         </div>
 
-        <div className="absolute top-[253px] left-[135px] z-40">
+        <div className="absolute top-[65%] md:top-[253px] left-[135px] z-40">
           <DailyClaims />
         </div>
       </div>
