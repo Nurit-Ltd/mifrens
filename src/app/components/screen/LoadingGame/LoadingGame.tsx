@@ -43,7 +43,7 @@ const LoadingGame = () => {
           </div>
         )}
         {!loading && (
-          <div>
+          <div className="space-y-2">
             <button
               onClick={openModal}
               className="absolute top-[75%] left-1/2 transform -translate-x-1/2 p-2.5 rounded h-8 play-button flex items-center justify-center font-semibold text-darkBlue"

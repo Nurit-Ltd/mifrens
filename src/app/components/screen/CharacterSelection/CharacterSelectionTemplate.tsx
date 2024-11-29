@@ -57,7 +57,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
   return (
     <div className="w-full h-full">
       {/* Character Display */}
-      <div className="w-[290px] h-[244px] md:w-[348px] md:h-[302px] relative -top-5">
+      <div className="w-[348px] h-[302px] relative -top-5">
         {/* Character Name */}
         <div className="flex items-center justify-center">
           <div className="w-[188px] h-[29px] px-2 story-shapes flex items-center justify-center relative z-30">
@@ -75,7 +75,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </div>
         {/* Character Image */}
         <div className="absolute bottom-0 top-[18px] left-1/2 transform -translate-x-1/2 z-30">
-          <div className="md:w-[134px] md:h-[279px] w-auto h-[212px]">
+          <div className="w-[134px] h-[279px]">
             <Image
               width={134}
               height={279}
@@ -132,19 +132,19 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
 
       {/* Info Details border-51-0-51-white */}
       <div>
-        <div className="absolute top-[61px] left-[480.93px] md:left-[567.93px] w-[38px] h-6 rounded-tl rounded-tr info-main">
-          <div className="relative w-[38px] h-[26px]">
-            <div
-              id="2nd-absolute"
-              className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[37px] h-[25px] px-2 pt-1 pb-[2px] info-div coin-nav rounded-tl rounded-tr"
-            >
-              <h4 className="text-xs font-medium tracking-[-1%] text-[#C4D030]">
-                Info
-              </h4>
+        <div className="absolute top-[75px] right-8 md:right-6 z-30">
+          <div className="w-[38px] h-6 rounded-tl rounded-tr info-main ml-2">
+            <div className="relative w-[38px] h-[26px]">
+              <div
+                id="2nd-absolute"
+                className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[37px] h-[25px] px-2 pt-1 pb-[2px] info-div coin-nav rounded-tl rounded-tr"
+              >
+                <h4 className="text-xs font-medium tracking-[-1%] text-[#C4D030]">
+                  Info
+                </h4>
+              </div>
             </div>
           </div>
-        </div>
-        <div className="absolute top-[83px] right-8 md:right-6 z-30">
           <div className="w-[210px] md:w-[228px] h-[170px] md:h-[191px] rounded info-details-main  relative">
             <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[210px] md:w-[226.5px] h-[170px] md:h-[189.5px] p-3 rounded coin-nav bg-[#182136]">
               {characters
