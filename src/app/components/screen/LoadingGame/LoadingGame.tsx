@@ -35,7 +35,7 @@ const LoadingGame = () => {
         />
         {/* Loading Progress Bar */}
         {loading && (
-          <div className="absolute top-[85%] left-1/2 transform -translate-x-1/2 w-[85%] h-[9.6px] bg-grayLoad rounded-sm overflow-hidden flex items-center">
+          <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 w-[85%] h-[9.6px] bg-grayLoad rounded-sm overflow-hidden flex items-center">
             <div
               className="h-[7.29px] loading-bg transition-all duration-100"
               style={{ width: `${progress}%` }}
