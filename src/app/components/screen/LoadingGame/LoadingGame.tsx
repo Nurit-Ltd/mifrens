@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import loadingImage from "../../../../assets/loading-bg.svg";
+import loadingImage from "../../../../assets/loading-bg.png";
 import PlayNowModal from "./PlayNowModal";
 
 const LoadingGame = () => {
