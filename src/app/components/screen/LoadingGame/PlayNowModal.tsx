@@ -131,7 +131,7 @@ const PlayNowModal = () => {
         )}
 
         {/* Next Button */}
-        <div className="absolute bottom-6 right-7 flex items-center justify-end">
+        <div className="absolute bottom-[5%] md:bottom-6 right-8 md:right-7">
           <button
             onClick={handleNext}
             className="w-[147px] h-8 next-button rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"

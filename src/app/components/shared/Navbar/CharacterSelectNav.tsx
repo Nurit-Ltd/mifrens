@@ -7,8 +7,8 @@ import NavModal from "./NavModal";
 const CharacterSelectNav = () => {
   const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
   return (
-    <nav className="w-full px-6 h-10 bg-[#0C17244D]/[30%] flex items-center justify-between border-bottom-10-white">
-      <div className="w-[142px] h-6 nav-select-char flex items-center justify-center">
+    <nav className="w-full px-8 md:px-6 h-10 bg-[#0C17244D]/[30%] flex items-center justify-between border-bottom-10-white">
+      <div className="max-w-[142px] h-6 nav-select-char flex items-center justify-center">
         <h4 className="text-[13px] font-semibold tracking-[-1%] text-white uppercase">
           Character select
         </h4>

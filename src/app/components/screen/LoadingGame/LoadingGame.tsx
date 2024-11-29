@@ -25,7 +25,7 @@ const LoadingGame = () => {
   const openModal = () => setIsModalOpen(true);
   // const closeModal = () => setIsModalOpen(false);
   return (
-    <div className="relative flex flex-col items-center justify-center h-screen md:min-h-screen w-screen md:w-full">
+    <div className="relative flex flex-col items-center justify-center h-screen md:min-h-screen w-screen md:w-full overflow-x-hidden">
       {/* Background Image */}
       <div className="relative">
         <Image
