@@ -57,7 +57,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
   return (
     <div className="w-full h-full">
       {/* Character Display */}
-      <div className="w-[348px] h-[302px] relative -top-5">
+      <div className="w-[348px] h-[302px] relative pt-2.5 lg:pt-0">
         {/* Character Name */}
         <div className="flex items-center justify-center">
           <div className="w-[188px] h-[29px] px-2 story-shapes flex items-center justify-center relative z-30">
@@ -132,7 +132,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
 
       {/* Info Details border-51-0-51-white */}
       <div>
-        <div className="absolute top-[75px] right-8 md:right-6 z-30">
+        <div className="absolute top-[75px] right-8 lg:right-6 z-30">
           <div className="w-[38px] h-6 rounded-tl rounded-tr info-main ml-2">
             <div className="relative w-[38px] h-[26px]">
               <div
@@ -145,8 +145,8 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
               </div>
             </div>
           </div>
-          <div className="w-[210px] md:w-[228px] h-[170px] md:h-[191px] rounded info-details-main  relative">
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[210px] md:w-[226.5px] h-[170px] md:h-[189.5px] p-3 rounded coin-nav bg-[#182136]">
+          <div className="w-[210px] lg:w-[228px] h-[170px] lg:h-[191px] rounded info-details-main  relative">
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[210px] lg:w-[226.5px] h-[170px] lg:h-[189.5px] p-3 rounded coin-nav bg-[#182136]">
               {characters
                 .filter((char) => char.id === selectedCharacter)
                 .map((character) => (
@@ -160,7 +160,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </div>
 
         {/* Next Button */}
-        <div className="absolute bottom-[5%] md:bottom-6 right-8 md:right-7">
+        <div className="absolute bottom-[5%] lg:bottom-6 right-8 lg:right-7">
           <button
             onClick={() => setIsModalOpen(true)}
             className="w-[116px] h-8 next-button-character rounded flex items-center justify-center font-semibold text-darkBlue relative z-20 cursor-pointer"

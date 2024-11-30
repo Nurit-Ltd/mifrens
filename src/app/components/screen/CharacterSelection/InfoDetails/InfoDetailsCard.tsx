@@ -25,14 +25,14 @@ const InfoDetailsCard = ({ character }: InfoDetailsCardProps) => {
   return (
     <div className="space-y-2.5">
       {/* Info */}
-      <h4 className="text-[10px] md:text-xs text-[#E7E9EC]">{character.info}</h4>
+      <h4 className="text-[10px] lg:text-xs text-[#E7E9EC]">{character.info}</h4>
 
       {/* Traits */}
       <div className="space-y-[2px]">
         <h5 className="text-[8px] text-white/[50%]  tracking-[-1%] uppercase">
           TRAITS
         </h5>
-        <div className="grid grid-cols-2 gap-1 md:gap-2.5">
+        <div className="grid grid-cols-2 gap-1 lg:gap-2.5">
           {character.traits.map((trait, index) => (
             <div
               className="flex items-center gap-1"
@@ -46,7 +46,7 @@ const InfoDetailsCard = ({ character }: InfoDetailsCardProps) => {
       </div>
 
       {/* Weapon */}
-      <div className="p-1 md:p-2 rounded-md coin-nav gun-div flex flex-col md:gap-1 items-center justify-center">
+      <div className="p-1 lg:p-2 rounded-md coin-nav gun-div flex flex-col lg:gap-1 items-center justify-center">
         <h5 className="text-[8px] text-[#C5C9D1] tracking-[-1%] uppercase">
           WEAPON
         </h5>

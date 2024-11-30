@@ -25,13 +25,13 @@ const LoadingGame = () => {
   const openModal = () => setIsModalOpen(true);
   // const closeModal = () => setIsModalOpen(false);
   return (
-    <div className="relative flex flex-col items-center justify-center h-screen md:min-h-screen w-screen md:w-full overflow-x-hidden">
+    <div className="relative flex flex-col items-center justify-center h-screen lg:min-h-screen w-screen lg:w-full overflow-x-hidden">
       {/* Background Image */}
       <div className="relative">
         <Image
           src={loadingImage}
           alt="Loading Background"
-          className="w-screen md:w-[812px] h-screen md:h-[375px] object-cover"
+          className="w-screen lg:w-[812px] h-screen lg:h-[375px] lg:object-cover"
         />
         {/* Loading Progress Bar */}
         {loading && (
