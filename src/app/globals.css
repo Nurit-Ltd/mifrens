@@ -147,6 +147,15 @@ iframe.iframe.landscape {
     rgba(255, 255, 255, 0) 100.25%
   );
 }
+.table-row-bg {
+  background: linear-gradient(
+    263.3deg,
+    rgba(41, 53, 87, 0) 2.14%,
+    rgba(41, 53, 87, 0.3) 49.94%,
+    rgba(41, 53, 87, 0) 98.71%
+  );
+  backdrop-filter: blur(16.700000762939453px);
+}
 .gun-div {
   background: linear-gradient(
     263.3deg,
