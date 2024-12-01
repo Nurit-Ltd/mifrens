@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import blurLayer from "../../assets/home/blur-layer.svg";
 import buttonShapes from "../../assets/home/button-shape.svg";
 import characterBig from "../../assets/home/character-big.png";
@@ -56,28 +57,21 @@ const Homepage = () => {
           </div>
         </div>
         {/* Upgrade button */}
-        <div className=" absolute top-[126px] left-[4rem] lg:left-[58px] z-30">
-          <button className="w-[70px] h-[28px] upgrade-button text-[10px] text-[#E7E9EC] relative">
-            Upgrade
-            <div className="absolute bottom-[2px] left-1/2 transform -translate-x-1/2">
-              <Image
-                src={buttonShapes}
-                alt="buttonShapes"
-              />
+        <div className="absolute top-[126px] left-[4rem] lg:left-[58px] z-30">
+          <Link href={"./upgrade-character"}>
+            <div className="w-[70px] h-[28px] upgrade-button text-[10px] text-[#E7E9EC] relative flex items-center justify-center">
+              Upgrade
+              <div className="absolute bottom-[2px] left-1/2 transform -translate-x-1/2">
+                <Image src={buttonShapes} alt="buttonShapes" />
+              </div>
             </div>
-          </button>
+          </Link>
         </div>
         <div className="absolute top-[49.67px] left-0 z-20">
-          <Image
-            src={splashScreen}
-            alt="splashScreen"
-          />
+          <Image src={splashScreen} alt="splashScreen" />
         </div>
         <div className="absolute top-[0px] bottom-0 left-[0px] z-10">
-          <Image
-            src={blurLayer}
-            alt="blurLayer"
-          />
+          <Image src={blurLayer} alt="blurLayer" />
         </div>
         {/* all details button */}
         <div className="absolute right-2 top-[23%] lg:right-8 lg:top-[113px] scale-[80%] lg:scale-100">
