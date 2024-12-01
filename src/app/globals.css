@@ -313,3 +313,13 @@ iframe.iframe.landscape {
   background: linear-gradient(180deg, #3a3939 0%, #323232 50%);
   box-shadow: 0px 1px 0px 0px #5e5e5e inset;
 }
+
+.upgrade-modal-bg {
+  background: linear-gradient(
+    270deg,
+    rgba(18, 28, 56, 0) 0%,
+    rgba(18, 28, 56, 0.5) 50%,
+    rgba(18, 28, 56, 0.125) 100%
+  );
+  backdrop-filter: blur(22.200000762939453px);
+}

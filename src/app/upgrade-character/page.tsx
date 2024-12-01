@@ -10,6 +10,7 @@ import rightTwo from "../../assets/upgrade-character/right-2.svg";
 import rightThree from "../../assets/upgrade-character/right-3.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
 import DataTable from "../components/screen/UpgradeCharacter/DataTable";
+import UpgradeLoading from "../components/screen/UpgradeCharacter/UpgradeLoading";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
 import UpgradeChaNav from "../components/shared/Navbar/UpgradeChaNav";
 
@@ -147,10 +148,7 @@ const UpgradeCharacterPage = () => {
       <UpgradeModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
         {isUpgrading ? (
           <div>
-            <h3 className="text-lg font-bold mb-4">Upgrading...</h3>
-            <p>
-              Loading Level {level} → Level {level + 1}
-            </p>
+            <UpgradeLoading />
           </div>
         ) : (
           <div>
