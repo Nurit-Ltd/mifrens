@@ -6,6 +6,7 @@ import categoriesIcon from "../../assets/upgrade-character/categories-icon.svg";
 import Coin from "../../assets/upgrade-character/f-coin.svg";
 import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
+import DataTable from "../components/screen/UpgradeCharacter/DataTable";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
 import UpgradeChaNav from "../components/shared/Navbar/UpgradeChaNav";
 
@@ -79,6 +80,11 @@ const UpgradeCharacterPage = () => {
               </div>
             </div>
           </div>
+          {/* data table part */}
+          <div className="absolute top-[122.14px] left-[325px]">
+            <DataTable />
+          </div>
+          {/* bottom part */}
           <div className="absolute top-[309px] left-[325px]">
             <div className="flex items-center justify-between w-[245px] h-[49px] pt-[3px] px-2 level-main">
               <div className="w-[35px]  flex flex-col items-center">
@@ -108,7 +114,7 @@ const UpgradeCharacterPage = () => {
             <button
               onClick={handleUpgradeClick}
               disabled={isDisabled}
-              className={`w-[108px] h-[32px] button-bg rounded flex items-center justify-center gap-[3px]${
+              className={`w-[108px] h-[32px] button-bg rounded flex items-center justify-center gap-[3px] relative ${
                 isDisabled ? "bg-gray-400 cursor-default " : "bg-orange-400"
               }`}
             >
@@ -119,6 +125,7 @@ const UpgradeCharacterPage = () => {
                 </span>
               </div>
               <Image src={rightIcon} alt="rightIcon" />
+              <div className="absolute bottom-[1px] left-1/2 transform -translate-x-1/2 w-[69px] h-[.97px] button-line"></div>
             </button>
           </div>
         </div>

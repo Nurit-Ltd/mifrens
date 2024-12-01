@@ -139,6 +139,14 @@ iframe.iframe.landscape {
 
   box-shadow: 0px 1px 0px 0px #fbf86b inset;
 }
+.button-line {
+  background: linear-gradient(
+    270deg,
+    rgba(255, 255, 255, 0) 0.56%,
+    #ffffff 49.61%,
+    rgba(255, 255, 255, 0) 100.25%
+  );
+}
 .gun-div {
   background: linear-gradient(
     263.3deg,
