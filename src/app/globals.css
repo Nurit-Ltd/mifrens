@@ -12,7 +12,7 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  @apply w-full lg:max-w-[812px];
+  @apply w-full lg:max-w-[812px] bg-black lg:bg-white;
   margin: 0 auto;
   position: relative;
   box-sizing: border-box;
