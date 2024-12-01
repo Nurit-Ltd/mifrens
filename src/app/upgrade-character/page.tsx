@@ -1,6 +1,9 @@
 "use client";
 import Image from "next/image";
 import { useState } from "react";
+import rightIcon from "../../assets/upgrade-character/arrow-right.svg";
+import categoriesIcon from "../../assets/upgrade-character/categories-icon.svg";
+import Coin from "../../assets/upgrade-character/f-coin.svg";
 import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
@@ -34,7 +37,7 @@ const UpgradeCharacterPage = () => {
           <div className="absolute top-[34.36px] left-[-29px]">
             <Image src={upDateChaLight} alt="upDateChaLight" />
           </div>
-          <div className="absolute top-[4px] left-[61px] z-30">
+          <div className="absolute top-[3px] left-[61px] z-30">
             <div className="w-[235px] h-full">
               <Image
                 alt={"image"}
@@ -43,29 +46,79 @@ const UpgradeCharacterPage = () => {
               />
             </div>
           </div>
-          <div className="absolute top-[60.65px] left-[325px]">
-            <div className="flex items-center gap-1">
-              <h4>SIR M’FREN</h4>
-              <h5>300/300</h5>
-              <div>
-                Level
-                <h3 className="text-3xl">{level}</h3>
+          {/* right side */}
+          {/* character Heading part */}
+          <div className="absolute top-[58px] left-[325px]">
+            <div className="h-[49px] w-[291px] relative flex justify-between">
+              <div className="w-[123px] h-[29px] upCharacter-title-bg flex items-center justify-center gap-1 rounded-sm">
+                <Image src={categoriesIcon} alt="categoriesIcon" />
+                <h4 className="text-sm tracking-[-1%] font-medium text-white uppercase">
+                  SIR M’FREN
+                </h4>
+              </div>
+              <div className="absolute top-[38px]">
+                <div className="w-[229.8px] h-[4.62px] progress-bg rounded-tr-[0.69px]"></div>
+              </div>
+              <div className=" absolute top-[23px] left-[179px]">
+                <p
+                  className="text-[10px] font-semibold text-white tracking-[-1%]"
+                  style={{
+                    WebkitTextStroke: "0.6px #295812",
+                  }}
+                >
+                  300/300
+                </p>
+              </div>
+              <div className="w-[35px] h-[49px] flex flex-col items-center">
+                <p className="text-[8px] leading-[12.4px] tracking-[-1%] text-white/[50%]">
+                  Level
+                </p>
+                <h3 className="text-[27px] font-semibold leading-[41px] text-[#E7E9EC] tracking-[-1%]">
+                  0{level}
+                </h3>
               </div>
             </div>
           </div>
-          <div className="absolute top-[309px] left-[325px] flex gap-11">
-            <div className="flex items-center justify-between w-[245px]">
-              <div>Level 01</div>
-              <div>Level 02</div>
+          <div className="absolute top-[309px] left-[325px]">
+            <div className="flex items-center justify-between w-[245px] h-[49px] pt-[3px] px-2 level-main">
+              <div className="w-[35px]  flex flex-col items-center">
+                <p className="text-[8px] leading-[12.4px] tracking-[-1%] text-white/[50%]">
+                  Level
+                </p>
+                <h3 className="text-[27px] mt-[-5px] font-semibold  text-[#E7E9EC] tracking-[-1%]">
+                  0{level}
+                </h3>
+              </div>
+              <div className="w-[35px] flex flex-col items-center">
+                <p className="text-[8px] leading-[12.4px] tracking-[-1%] text-white/[50%]">
+                  Level
+                </p>
+                <div
+                  className="text-[27px] mt-[-5px] font-semibold text-gradient-next  tracking-[-1%]"
+                  style={{
+                    textShadow: "0px 0px 9.9px #b5c02ca3",
+                  }}
+                >
+                  0{level + 1}
+                </div>
+              </div>
             </div>
+          </div>
+          <div className="absolute top-[323.5px] left-[680px]">
             <button
               onClick={handleUpgradeClick}
               disabled={isDisabled}
-              className={`px-4 py-2 text-white font-bold rounded transition ${
+              className={`w-[108px] h-[32px] button-bg rounded flex items-center justify-center gap-[3px]${
                 isDisabled ? "bg-gray-400 cursor-default " : "bg-orange-400"
               }`}
             >
-              {isDisabled ? "Upgraded" : "Upgrade Level"}
+              <div className="flex items-center gap-1">
+                <Image src={Coin} alt="Coin" />
+                <span className="text-xs font-semibold text-[#0C1A35]">
+                  1,000
+                </span>
+              </div>
+              <Image src={rightIcon} alt="rightIcon" />
             </button>
           </div>
         </div>

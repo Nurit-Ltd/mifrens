@@ -74,7 +74,33 @@ iframe.iframe.landscape {
   box-shadow: 0px 1px 0px 0px #eaf46b inset;
   box-shadow: 0px -1px 0px 0px #89921d inset;
 }
+
+.upCharacter-title-bg {
+  background: linear-gradient(
+      0deg,
+      rgba(41, 53, 87, 0.5),
+      rgba(41, 53, 87, 0.5)
+    ),
+    linear-gradient(
+      265.23deg,
+      rgba(196, 208, 48, 0.25) 3.85%,
+      rgba(196, 208, 48, 0) 100%
+    );
+  backdrop-filter: blur(16.700000762939453px);
+}
+.progress-bg {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #c4d030 100%);
+}
 .coin-nav {
+  backdrop-filter: blur(16.700000762939453px);
+}
+.level-main {
+  background: linear-gradient(
+    263.3deg,
+    rgba(41, 53, 87, 0) 2.14%,
+    rgba(41, 53, 87, 0.3) 49.94%,
+    rgba(41, 53, 87, 0) 98.71%
+  );
   backdrop-filter: blur(16.700000762939453px);
 }
 .active-bg-tab {
@@ -90,6 +116,15 @@ iframe.iframe.landscape {
     );
   backdrop-filter: blur(16.700000762939453px);
 }
+.level-next {
+  box-shadow: 0px 0px 9.9px 0px #b5c02ca3;
+}
+
+.text-gradient-next {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #87901d 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
 .active-sm-character {
   backdrop-filter: blur(20.49545669555664px);
 
@@ -97,6 +132,12 @@ iframe.iframe.landscape {
 }
 .blur-select-char-main-button {
   backdrop-filter: blur(22.136390686035156px);
+}
+.button-bg {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #87901d 100%);
+  box-shadow: 0px 1px 0px 0px #eaf46b inset;
+
+  box-shadow: 0px 1px 0px 0px #fbf86b inset;
 }
 .gun-div {
   background: linear-gradient(
