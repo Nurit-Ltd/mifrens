@@ -1,31 +1,10 @@
+import { tableData } from "@/app/data/tableData";
 import Image from "next/image";
-import health from "../../../../assets/upgrade-character/health-icon.svg";
-import rightOne from "../../../../assets/upgrade-character/right-1.svg";
-import rightTwo from "../../../../assets/upgrade-character/right-2.svg";
-import rightThree from "../../../../assets/upgrade-character/right-3.svg";
-import shield from "../../../../assets/upgrade-character/shield.svg";
-
-const dataRows = [
-  {
-    icon: health,
-    title: "Health",
-    currentValue: 300,
-    images: [rightOne, rightTwo, rightThree],
-    newValue: 350,
-  },
-  {
-    icon: shield,
-    title: "Shield",
-    currentValue: 4,
-    images: [rightOne, rightTwo, rightThree],
-    newValue: 4,
-  },
-];
 
 const DataTable = () => {
   return (
     <div className="w-[392px] h-[166px] space-y-1">
-      {dataRows.map((row, index) => (
+      {tableData.map((row, index) => (
         <div
           key={index}
           className="w-full h-[30px] px-2 flex items-center gap-1 table-row-bg"

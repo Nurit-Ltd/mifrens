@@ -5,6 +5,9 @@ import rightIcon from "../../assets/upgrade-character/arrow-right.svg";
 import categoriesIcon from "../../assets/upgrade-character/categories-icon.svg";
 import Coin from "../../assets/upgrade-character/f-coin.svg";
 import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
+import rightOne from "../../assets/upgrade-character/right-1.svg";
+import rightTwo from "../../assets/upgrade-character/right-2.svg";
+import rightThree from "../../assets/upgrade-character/right-3.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
 import DataTable from "../components/screen/UpgradeCharacter/DataTable";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
@@ -94,6 +97,15 @@ const UpgradeCharacterPage = () => {
                 <h3 className="text-[27px] mt-[-5px] font-semibold  text-[#E7E9EC] tracking-[-1%]">
                   0{level}
                 </h3>
+              </div>
+              <div className="w-[82.5px]  flex items-center justify-center">
+                <Image src={rightOne} alt="rightOne" />
+                <Image src={rightTwo} alt="rightTwo" className="ml-[-8px]" />
+                <Image
+                  src={rightThree}
+                  alt="rightThree"
+                  className="ml-[-8px]"
+                />
               </div>
               <div className="w-[35px] flex flex-col items-center">
                 <p className="text-[8px] leading-[12.4px] tracking-[-1%] text-white/[50%]">
