@@ -4,6 +4,7 @@ import { useState } from "react";
 import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
+import UpgradeChaNav from "../components/shared/Navbar/UpgradeChaNav";
 
 const UpgradeCharacterPage = () => {
   const [level, setLevel] = useState(1);
@@ -28,6 +29,8 @@ const UpgradeCharacterPage = () => {
     <div className="flex flex-col items-center justify-center min-h-screen w-screen lg:w-full overflow-x-hidden">
       <div className="w-screen lg:w-[812px] h-screen lg:h-[375px] bg-[url('/upgrade-cha-page-bg.svg')] bg-[#081626] text-white overflow-hidden">
         <div className="w-screen lg:w-[812px] h-screen lg:h-[375px] bg-[url('/upgrade-cha-page-bg-light.svg')] text-white relative overflow-hidden">
+          <UpgradeChaNav />
+          {/* character part left side */}
           <div className="absolute top-[34.36px] left-[-29px]">
             <Image src={upDateChaLight} alt="upDateChaLight" />
           </div>

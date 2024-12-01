@@ -70,6 +70,10 @@ iframe.iframe.landscape {
   );
   backdrop-filter: blur(16.700000762939453px);
 }
+.shadow-for-button {
+  box-shadow: 0px 1px 0px 0px #eaf46b inset;
+  box-shadow: 0px -1px 0px 0px #89921d inset;
+}
 .coin-nav {
   backdrop-filter: blur(16.700000762939453px);
 }
