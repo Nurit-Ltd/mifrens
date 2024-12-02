@@ -70,7 +70,37 @@ iframe.iframe.landscape {
   );
   backdrop-filter: blur(16.700000762939453px);
 }
+.shadow-for-button {
+  box-shadow: 0px 1px 0px 0px #eaf46b inset;
+  box-shadow: 0px -1px 0px 0px #89921d inset;
+}
+
+.upCharacter-title-bg {
+  background: linear-gradient(
+      0deg,
+      rgba(41, 53, 87, 0.5),
+      rgba(41, 53, 87, 0.5)
+    ),
+    linear-gradient(
+      265.23deg,
+      rgba(196, 208, 48, 0.25) 3.85%,
+      rgba(196, 208, 48, 0) 100%
+    );
+  backdrop-filter: blur(16.700000762939453px);
+}
+.progress-bg {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #c4d030 100%);
+}
 .coin-nav {
+  backdrop-filter: blur(16.700000762939453px);
+}
+.level-main {
+  background: linear-gradient(
+    263.3deg,
+    rgba(41, 53, 87, 0) 2.14%,
+    rgba(41, 53, 87, 0.3) 49.94%,
+    rgba(41, 53, 87, 0) 98.71%
+  );
   backdrop-filter: blur(16.700000762939453px);
 }
 .active-bg-tab {
@@ -86,6 +116,15 @@ iframe.iframe.landscape {
     );
   backdrop-filter: blur(16.700000762939453px);
 }
+.level-next {
+  box-shadow: 0px 0px 9.9px 0px #b5c02ca3;
+}
+
+.text-gradient-next {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #87901d 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
 .active-sm-character {
   backdrop-filter: blur(20.49545669555664px);
 
@@ -93,6 +132,29 @@ iframe.iframe.landscape {
 }
 .blur-select-char-main-button {
   backdrop-filter: blur(22.136390686035156px);
+}
+.button-bg {
+  background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #87901d 100%);
+  box-shadow: 0px 1px 0px 0px #eaf46b inset;
+
+  box-shadow: 0px 1px 0px 0px #fbf86b inset;
+}
+.button-line {
+  background: linear-gradient(
+    270deg,
+    rgba(255, 255, 255, 0) 0.56%,
+    #ffffff 49.61%,
+    rgba(255, 255, 255, 0) 100.25%
+  );
+}
+.table-row-bg {
+  background: linear-gradient(
+    263.3deg,
+    rgba(41, 53, 87, 0) 2.14%,
+    rgba(41, 53, 87, 0.3) 49.94%,
+    rgba(41, 53, 87, 0) 98.71%
+  );
+  backdrop-filter: blur(16.700000762939453px);
 }
 .gun-div {
   background: linear-gradient(
@@ -250,4 +312,24 @@ iframe.iframe.landscape {
 .upgrade-button {
   background: linear-gradient(180deg, #3a3939 0%, #323232 50%);
   box-shadow: 0px 1px 0px 0px #5e5e5e inset;
+}
+
+.upgrade-modal-bg {
+  background: linear-gradient(
+    270deg,
+    rgba(18, 28, 56, 0) 0%,
+    rgba(18, 28, 56, 0.5) 50%,
+    rgba(18, 28, 56, 0.125) 100%
+  );
+  backdrop-filter: blur(22.200000762939453px);
+}
+
+.level-upgrading {
+  background: linear-gradient(
+    263.3deg,
+    rgba(41, 53, 87, 0) 2.14%,
+    rgba(41, 53, 87, 0.3) 49.94%,
+    rgba(41, 53, 87, 0) 98.71%
+  );
+  backdrop-filter: blur(38.0524787902832px);
 }

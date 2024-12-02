@@ -88,10 +88,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         {/* Slab and Shadow */}
         <div className="absolute bottom-3 left-1/2 transform -translate-x-1/2 z-10">
           <div className="relative">
-            <Image
-              src={slab}
-              alt="slab"
-            />
+            <Image src={slab} alt="slab" />
             <div className="absolute bottom-2 left-1/2 transform -translate-x-1/2">
               <Image
                 width={108}
@@ -105,10 +102,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
         </div>
         {/* Light Effect */}
         <div className="absolute bottom-0 left-0 right-0 top-0 z-20">
-          <Image
-            src={light}
-            alt="light"
-          />
+          <Image src={light} alt="light" />
         </div>
       </div>
 
@@ -150,10 +144,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
               {characters
                 .filter((char) => char.id === selectedCharacter)
                 .map((character) => (
-                  <InfoDetailsCard
-                    key={character.id}
-                    character={character}
-                  />
+                  <InfoDetailsCard key={character.id} character={character} />
                 ))}
             </div>
           </div>
