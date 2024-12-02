@@ -11,7 +11,7 @@ const UpgradeLoading = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setStep((prev) => (prev === 3 ? 1 : prev + 1));
-    }, 500);
+    }, 400);
     return () => clearInterval(interval);
   }, []);
   return (

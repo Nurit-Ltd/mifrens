@@ -90,6 +90,7 @@ iframe.iframe.landscape {
 }
 .progress-bg {
   background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #c4d030 100%);
+  backdrop-filter: blur(2.7427563667297363px);
 }
 .coin-nav {
   backdrop-filter: blur(16.700000762939453px);
