@@ -3,11 +3,14 @@ import Image from "next/image";
 import { useState } from "react";
 import rightIcon from "../../assets/upgrade-character/arrow-right.svg";
 import categoriesIcon from "../../assets/upgrade-character/categories-icon.svg";
+import coinDis from "../../assets/upgrade-character/coin-dis.svg";
 import Coin from "../../assets/upgrade-character/f-coin.svg";
 import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
 import DataTable from "../components/screen/UpgradeCharacter/DataTable";
+import DataTableLevelTwo from "../components/screen/UpgradeCharacter/DataTableLevelTwo";
 import RightArrowLoader from "../components/screen/UpgradeCharacter/RightArrowLoader";
+import SuccessLoader from "../components/screen/UpgradeCharacter/SuccessLoader";
 import UpgradeLoading from "../components/screen/UpgradeCharacter/UpgradeLoading";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
 import UpgradeChaNav from "../components/shared/Navbar/UpgradeChaNav";
@@ -40,7 +43,7 @@ const UpgradeCharacterPage = () => {
           <div className="absolute top-[34.36px] left-[-29px]">
             <Image src={upDateChaLight} alt="upDateChaLight" />
           </div>
-          <div className="absolute top-[3px] left-[61px] z-30">
+          <div className="absolute top-[3px] left-[40px] lg:left-[61px] z-30">
             <div className="w-[235px] h-full">
               <Image
                 alt={"image"}
@@ -51,7 +54,7 @@ const UpgradeCharacterPage = () => {
           </div>
           {/* right side */}
           {/* character Heading part */}
-          <div className="absolute top-[58px] left-[325px]">
+          <div className="absolute top-12 lg:top-[58px] left-[305px] lg:left-[325px]">
             <div className="h-[49px] w-[291px] relative flex justify-between">
               <div className="w-[123px] h-[29px] upCharacter-title-bg flex items-center justify-center gap-1 rounded-sm">
                 <Image src={categoriesIcon} alt="categoriesIcon" />
@@ -69,7 +72,7 @@ const UpgradeCharacterPage = () => {
                     WebkitTextStroke: "0.6px #295812",
                   }}
                 >
-                  300/300
+                  {level === 1 ? "300/300" : "350/250"}
                 </p>
               </div>
               <div className="w-[35px] h-[49px] flex flex-col items-center">
@@ -83,11 +86,11 @@ const UpgradeCharacterPage = () => {
             </div>
           </div>
           {/* data table part */}
-          <div className="absolute top-[122.14px] left-[325px]">
-            <DataTable />
+          <div className="absolute top-[100px] lg:top-[122.14px] left-[305px] lg:left-[325px]">
+            {level === 1 ? <DataTable /> : <DataTableLevelTwo />}
           </div>
           {/* bottom part */}
-          <div className="absolute top-[309px] left-[325px]">
+          <div className="absolute top-[280px] lg:top-[309px] left-[305px] lg:left-[325px]">
             <div className="flex items-center justify-between w-[245px] h-[49px] pt-[3px] px-2 level-main">
               <div className="w-[35px]  flex flex-col items-center">
                 <p className="text-[8px] leading-[12.4px] tracking-[-1%] text-white/[50%]">
@@ -115,22 +118,35 @@ const UpgradeCharacterPage = () => {
               </div>
             </div>
           </div>
-          <div className="absolute top-[323.5px] left-[680px]">
+          <div className="absolute top-[290px] lg:top-[323.5px] left-[620px] lg:left-[680px]">
             <button
               onClick={handleUpgradeClick}
               disabled={isDisabled}
-              className={`w-[108px] h-[32px] button-bg rounded flex items-center justify-center gap-[3px] relative ${
-                isDisabled ? "bg-gray-400 cursor-default " : "bg-orange-400"
+              className={`w-[108px] h-[32px] rounded flex items-center justify-center gap-[3px] relative ${
+                isDisabled ? "bg-[#4B5111] cursor-default " : "button-bg"
               }`}
             >
               <div className="flex items-center gap-1">
-                <Image src={Coin} alt="Coin" />
-                <span className="text-xs font-semibold text-[#0C1A35]">
-                  1,000
+                {isDisabled ? (
+                  <Image src={coinDis} alt="coinDis" />
+                ) : (
+                  <Image src={Coin} alt="Coin" />
+                )}
+
+                <span
+                  className={`text-xs font-semibold ${
+                    isDisabled ? "text-[#979EAC]" : "text-[#0C1A35]"
+                  }`}
+                >
+                  {isDisabled ? "1500" : "1,000"}
                 </span>
               </div>
               <Image src={rightIcon} alt="rightIcon" />
-              <div className="absolute bottom-[1px] left-1/2 transform -translate-x-1/2 w-[69px] h-[.97px] button-line"></div>
+              {isDisabled ? (
+                ""
+              ) : (
+                <div className="absolute bottom-[1px] left-1/2 transform -translate-x-1/2 w-[69px] h-[.97px] button-line"></div>
+              )}
             </button>
           </div>
         </div>
@@ -138,16 +154,7 @@ const UpgradeCharacterPage = () => {
 
       {/* Upgrade Modal */}
       <UpgradeModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
-        {isUpgrading ? (
-          <div>
-            <UpgradeLoading />
-          </div>
-        ) : (
-          <div>
-            <h3 className="text-lg font-bold mb-4">Upgrade Successful!</h3>
-            <p>Now at Level {level}</p>
-          </div>
-        )}
+        {isUpgrading ? <UpgradeLoading /> : <SuccessLoader />}
       </UpgradeModal>
     </div>
   );
