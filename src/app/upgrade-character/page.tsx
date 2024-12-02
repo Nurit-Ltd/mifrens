@@ -8,6 +8,7 @@ import Coin from "../../assets/upgrade-character/f-coin.svg";
 import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
 import DataTable from "../components/screen/UpgradeCharacter/DataTable";
+import DataTableLevelTwo from "../components/screen/UpgradeCharacter/DataTableLevelTwo";
 import RightArrowLoader from "../components/screen/UpgradeCharacter/RightArrowLoader";
 import SuccessLoader from "../components/screen/UpgradeCharacter/SuccessLoader";
 import UpgradeLoading from "../components/screen/UpgradeCharacter/UpgradeLoading";
@@ -86,7 +87,7 @@ const UpgradeCharacterPage = () => {
           </div>
           {/* data table part */}
           <div className="absolute top-[100px] lg:top-[122.14px] left-[305px] lg:left-[325px]">
-            <DataTable />
+            {level === 1 ? <DataTable /> : <DataTableLevelTwo />}
           </div>
           {/* bottom part */}
           <div className="absolute top-[280px] lg:top-[309px] left-[305px] lg:left-[325px]">
