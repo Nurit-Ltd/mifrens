@@ -3,6 +3,7 @@ import Image from "next/image";
 import { useState } from "react";
 import rightIcon from "../../assets/upgrade-character/arrow-right.svg";
 import categoriesIcon from "../../assets/upgrade-character/categories-icon.svg";
+import coinDis from "../../assets/upgrade-character/coin-dis.svg";
 import Coin from "../../assets/upgrade-character/f-coin.svg";
 import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
@@ -120,18 +121,31 @@ const UpgradeCharacterPage = () => {
             <button
               onClick={handleUpgradeClick}
               disabled={isDisabled}
-              className={`w-[108px] h-[32px] button-bg rounded flex items-center justify-center gap-[3px] relative ${
-                isDisabled ? "bg-gray-400 cursor-default " : "bg-orange-400"
+              className={`w-[108px] h-[32px] rounded flex items-center justify-center gap-[3px] relative ${
+                isDisabled ? "bg-[#4B5111] cursor-default " : "button-bg"
               }`}
             >
               <div className="flex items-center gap-1">
-                <Image src={Coin} alt="Coin" />
-                <span className="text-xs font-semibold text-[#0C1A35]">
-                  1,000
+                {isDisabled ? (
+                  <Image src={coinDis} alt="coinDis" />
+                ) : (
+                  <Image src={Coin} alt="Coin" />
+                )}
+
+                <span
+                  className={`text-xs font-semibold ${
+                    isDisabled ? "text-[#979EAC]" : "text-[#0C1A35]"
+                  }`}
+                >
+                  {isDisabled ? "1500" : "1,000"}
                 </span>
               </div>
               <Image src={rightIcon} alt="rightIcon" />
-              <div className="absolute bottom-[1px] left-1/2 transform -translate-x-1/2 w-[69px] h-[.97px] button-line"></div>
+              {isDisabled ? (
+                ""
+              ) : (
+                <div className="absolute bottom-[1px] left-1/2 transform -translate-x-1/2 w-[69px] h-[.97px] button-line"></div>
+              )}
             </button>
           </div>
         </div>

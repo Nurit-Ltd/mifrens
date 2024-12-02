@@ -136,7 +136,6 @@ iframe.iframe.landscape {
 .button-bg {
   background: linear-gradient(180deg, #abb628 0%, #c4d030 50%, #87901d 100%);
   box-shadow: 0px 1px 0px 0px #eaf46b inset;
-
   box-shadow: 0px 1px 0px 0px #fbf86b inset;
 }
 .button-line {
