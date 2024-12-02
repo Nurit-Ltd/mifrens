@@ -8,6 +8,7 @@ import upDateChaLight from "../../assets/upgrade-character/light-up-cha.svg";
 import upCharacter from "../../assets/upgrade-character/up-character-4x.png";
 import DataTable from "../components/screen/UpgradeCharacter/DataTable";
 import RightArrowLoader from "../components/screen/UpgradeCharacter/RightArrowLoader";
+import SuccessLoader from "../components/screen/UpgradeCharacter/SuccessLoader";
 import UpgradeLoading from "../components/screen/UpgradeCharacter/UpgradeLoading";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
 import UpgradeChaNav from "../components/shared/Navbar/UpgradeChaNav";
@@ -138,16 +139,7 @@ const UpgradeCharacterPage = () => {
 
       {/* Upgrade Modal */}
       <UpgradeModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
-        {isUpgrading ? (
-          <div>
-            <UpgradeLoading />
-          </div>
-        ) : (
-          <div>
-            <h3 className="text-lg font-bold mb-4">Upgrade Successful!</h3>
-            <p>Now at Level {level}</p>
-          </div>
-        )}
+        {isUpgrading ? <UpgradeLoading /> : <SuccessLoader />}
       </UpgradeModal>
     </div>
   );

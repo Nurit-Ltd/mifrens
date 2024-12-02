@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import frameTitle from "../../../../assets/upgrade-character/frame-title.svg";
+import frameTitle from "../../../../assets/upgrade-character/frame-title-pn.png";
 import rightBig1 from "../../../../assets/upgrade-character/right-big-1.svg";
 import rightBig2 from "../../../../assets/upgrade-character/right-big-2.svg";
 import rightBig3 from "../../../../assets/upgrade-character/right-big-3.svg";
@@ -19,7 +19,7 @@ const UpgradeLoading = () => {
       <div className="flex items-center justify-center mt-3">
         <div className="w-[394px] flex flex-col items-center justify-center">
           <Image src={frameTitle} alt="frameTitle" />
-          <h2 className="text-[37.86px] text-white tracking-[2%] font-medium">
+          <h2 className="text-[37.86px] mt-[-10px] text-white tracking-[2%] font-medium">
             Upgrading
           </h2>
         </div>
@@ -74,7 +74,7 @@ const UpgradeLoading = () => {
             </div>
           </div>
         </div>
-        <div className="absolute top-[241.82px] left-[300px]">
+        <div className="absolute top-[241.82px] left-[300.5px]">
           <h4 className="text-xs text-[#C5C9D1]">
             M’Fren has been upgrade to Level 2
           </h4>
