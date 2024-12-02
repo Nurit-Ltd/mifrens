@@ -11,7 +11,7 @@ const UpgradeModal: React.FC<ModalProps> = ({ isOpen, children }) => {
 
   return (
     <div className="fixed inset-0  flex justify-center items-center z-50">
-      <div className="upgrade-modal-bg w-[813px] h-[335px] mt-10">
+      <div className="upgrade-modal-bg w-[813px] h-[335px] mt-10 relative">
         {children}
       </div>
     </div>

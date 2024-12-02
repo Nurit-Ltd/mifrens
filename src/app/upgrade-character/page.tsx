@@ -26,11 +26,11 @@ const UpgradeCharacterPage = () => {
     setIsDisabled(true);
 
     // Simulate upgrade process
-    setTimeout(() => {
-      setIsUpgrading(false);
-      setLevel(2);
-      setTimeout(() => setIsModalOpen(false), 1500);
-    }, 3000);
+    // setTimeout(() => {
+    //   setIsUpgrading(false);
+    //   setLevel(2);
+    //   setTimeout(() => setIsModalOpen(false), 1500);
+    // }, 3000);
   };
 
   return (

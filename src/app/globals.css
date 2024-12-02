@@ -323,3 +323,13 @@ iframe.iframe.landscape {
   );
   backdrop-filter: blur(22.200000762939453px);
 }
+
+.level-upgrading {
+  background: linear-gradient(
+    263.3deg,
+    rgba(41, 53, 87, 0) 2.14%,
+    rgba(41, 53, 87, 0.3) 49.94%,
+    rgba(41, 53, 87, 0) 98.71%
+  );
+  backdrop-filter: blur(38.0524787902832px);
+}
