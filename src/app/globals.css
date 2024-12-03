@@ -333,3 +333,49 @@ iframe.iframe.landscape {
   );
   backdrop-filter: blur(38.0524787902832px);
 }
+
+.battle-single-card-1 {
+  background: linear-gradient(360deg, #533719 0%, #b97b37 100%);
+  backdrop-filter: blur(16.700000762939453px);
+}
+.battle-single-card-2 {
+  background: linear-gradient(360deg, #1e2a36 0%, #293f67 100%);
+  backdrop-filter: blur(16.700000762939453px);
+}
+.battle-single-card-1:hover {
+  transition: all 0.3s ease;
+  border: 0.5px solid #c9d15e;
+  backdrop-filter: blur(16.700000762939453px);
+  box-shadow: 0px 0px 6px 0px #c9d15eb5;
+}
+.battle-single-card-2:hover {
+  transition: all 0.3s ease;
+  border: 0.5px solid #c9d15e;
+  backdrop-filter: blur(16.700000762939453px);
+  box-shadow: 0px 0px 6px 0px #c9d15eb5;
+}
+.battle-single-card-3:hover {
+  transition: all 0.3s ease;
+  border: 0.5px solid #c9d15e;
+  backdrop-filter: blur(16.700000762939453px);
+  box-shadow: 0px 0px 6px 0px #c9d15eb5;
+}
+.battle-single-card-3 {
+  background: linear-gradient(360deg, #2f273f 0%, #7a66a5 100%);
+  backdrop-filter: blur(16.700000762939453px);
+}
+.wager-card {
+  backdrop-filter: blur(43.543540954589844px);
+}
+.wager-card-head-bg {
+  backdrop-filter: blur(16.700000762939453px);
+}
+.entry-part {
+  background: linear-gradient(
+    266.82deg,
+    rgba(196, 208, 48, 0) -10.04%,
+    rgba(196, 208, 48, 0.117) 44.21%,
+    rgba(196, 208, 48, 0) 99.56%
+  );
+  backdrop-filter: blur(23.317340850830078px);
+}
