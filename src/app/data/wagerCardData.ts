@@ -26,4 +26,16 @@ export const wagerCardData = [
     icon: dollarIcon,
     sack: dollarSack,
   },
+  {
+    prize: 10000,
+    entry: 5000,
+    icon: dollarIcon,
+    sack: dollarSack,
+  },
+  {
+    prize: 10000,
+    entry: 5000,
+    icon: dollarIcon,
+    sack: dollarSack,
+  },
 ];
