@@ -1,3 +1,4 @@
+import Link from "next/link";
 import BattleAllCard from "../components/screen/BattleModes/BattleAllCard";
 import CommonNav from "../components/shared/Navbar/CommonNav";
 
@@ -9,9 +10,12 @@ const BattlePage = () => {
         <BattleAllCard />
         <div className="flex items-center justify-end">
           <div className="mt-5 lg:mt-7 mr-8 lg:mr-6">
-            <button className="w-[147px] h-8 next-button rounded flex items-center justify-center font-semibold text-darkBlue relative z-20">
+            <Link
+              href={"./wager"}
+              className="w-[147px] h-8 next-button rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"
+            >
               Next
-            </button>
+            </Link>
           </div>
         </div>
       </div>
