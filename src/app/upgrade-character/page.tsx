@@ -13,7 +13,7 @@ import RightArrowLoader from "../components/screen/UpgradeCharacter/RightArrowLo
 import SuccessLoader from "../components/screen/UpgradeCharacter/SuccessLoader";
 import UpgradeLoading from "../components/screen/UpgradeCharacter/UpgradeLoading";
 import UpgradeModal from "../components/screen/UpgradeCharacter/UpgradeModal";
-import UpgradeChaNav from "../components/shared/Navbar/UpgradeChaNav";
+import CommonNav from "../components/shared/Navbar/CommonNav";
 
 const UpgradeCharacterPage = () => {
   const [level, setLevel] = useState(1);
@@ -38,7 +38,7 @@ const UpgradeCharacterPage = () => {
     <div className="flex flex-col items-center justify-center min-h-screen w-screen lg:w-full overflow-x-hidden">
       <div className="w-screen lg:w-[812px] h-screen lg:h-[375px] bg-[url('/upgrade-cha-page-bg.svg')] bg-[#081626] text-white overflow-hidden">
         <div className="w-screen lg:w-[812px] h-screen lg:h-[375px] bg-[url('/upgrade-cha-page-bg-light.svg')] text-white relative overflow-hidden">
-          <UpgradeChaNav />
+          <CommonNav navTitle="Upgrades" backLink="/home" />
           {/* character part left side */}
           <div className="absolute top-[34.36px] left-[-29px]">
             <Image src={upDateChaLight} alt="upDateChaLight" />
