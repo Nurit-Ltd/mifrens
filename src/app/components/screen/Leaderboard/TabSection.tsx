@@ -10,7 +10,7 @@ const TabSection = () => {
   // Utility function to determine if a link is active
   const isActive = (path: string) => pathname === path;
   return (
-    <section className="p-2 flex items-center gap-2">
+    <section className="p-2 flex items-center gap-2 mt-2">
       {leaderboardTabs.map((link) => (
         <Link
           key={link.path}
