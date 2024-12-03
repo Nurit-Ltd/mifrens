@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import nife from "../../../../assets/home/battleknife.svg";
 import Community from "../../../../assets/home/community.svg";
 import bShadow from "../../../../assets/home/frame-battle.png";
@@ -23,7 +24,11 @@ const AllDetailsButton = () => {
             id="trop"
             className="absolute top-1/2 left-0 right-0 -translate-y-1/2 z-20"
           >
-            <Image src={nife} alt="nife" className="w-[40px] h-[40px]" />
+            <Image
+              src={nife}
+              alt="nife"
+              className="w-[40px] h-[40px]"
+            />
           </div>
         </div>
 
@@ -74,23 +79,35 @@ const AllDetailsButton = () => {
       <div className="flex items-center gap-2.5">
         <div className="w-[104.67px] h-[46px] match-detail rounded relative z-30">
           <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
-            <Image src={shop} alt="shop" />
+            <Image
+              src={shop}
+              alt="shop"
+            />
             <h5 className="text-[10px] text-white text-center tracking-[-1%]">
               Shop
             </h5>
           </button>
         </div>
-        <div className="w-[104.67px] h-[46px] match-detail rounded relative z-30">
+        <Link
+          href="/leaderboard"
+          className="w-[104.67px] h-[46px] match-detail rounded relative z-30 block"
+        >
           <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
-            <Image src={Leaderboard} alt="Leaderboard" />
+            <Image
+              src={Leaderboard}
+              alt="Leaderboard"
+            />
             <h5 className="text-[10px] text-white text-center tracking-[-1%]">
               Leaderboard
             </h5>
           </button>
-        </div>
+        </Link>
         <div className="w-[104.67px] h-[46px] match-detail rounded relative z-30">
           <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-[2px] items-center justify-center">
-            <Image src={Community} alt="Community" />
+            <Image
+              src={Community}
+              alt="Community"
+            />
             <h5 className="text-[10px] text-white text-center tracking-[-1%]">
               Community
             </h5>
