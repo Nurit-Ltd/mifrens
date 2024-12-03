@@ -333,3 +333,12 @@ iframe.iframe.landscape {
   );
   backdrop-filter: blur(38.0524787902832px);
 }
+
+.battle-single-card-2 {
+  background: linear-gradient(360deg, #1e2a36 0%, #293f67 100%);
+  backdrop-filter: blur(16.700000762939453px);
+}
+.battle-single-card-3 {
+  background: linear-gradient(360deg, #2f273f 0%, #7a66a5 100%);
+  backdrop-filter: blur(16.700000762939453px);
+}
