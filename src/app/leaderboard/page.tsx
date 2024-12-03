@@ -1,3 +1,4 @@
+import SummeryTable from "../components/screen/Leaderboard/SummeryTable";
 import TabSection from "../components/screen/Leaderboard/TabSection";
 import DynamicNavbar from "../components/shared/Navbar/DynamicNavbar";
 
@@ -12,6 +13,7 @@ const LeaderboardPage = () => {
         />
         <div className="px-8 lg:px-6">
           <TabSection />
+          <SummeryTable />
         </div>
       </div>
     </div>
