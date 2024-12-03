@@ -30,7 +30,7 @@ const UpgradeCharacterPage = () => {
     setTimeout(() => {
       setIsUpgrading(false);
       setLevel(2);
-      setTimeout(() => setIsModalOpen(false), 1500);
+      setTimeout(() => setIsModalOpen(false), 2700);
     }, 3000);
   };
 
@@ -63,7 +63,7 @@ const UpgradeCharacterPage = () => {
                 </h4>
               </div>
               <div className="absolute top-[38px]">
-                <div className="w-[229.8px] h-[4.62px] progress-bg rounded-tr-[0.69px]"></div>
+                <div className="w-[229.8px] h-[4.62px] progress-bg rounded-[0.69px] rounded-tr-[4.62px]"></div>
               </div>
               <div className=" absolute top-[23px] left-[179px]">
                 <p
