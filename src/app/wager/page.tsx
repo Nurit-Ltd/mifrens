@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import closeICon from "../../assets/wager/close-button.png";
+import WagerAllCard from "../components/screen/Wager/WagerAllCard";
 const WagerPage = () => {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen w-screen lg:w-full overflow-x-hidden">
@@ -10,7 +11,17 @@ const WagerPage = () => {
             <Image src={closeICon} alt="closeICon" className="" />
           </Link>
         </div>
-        <div></div>
+        <WagerAllCard />
+        <div className="flex items-center justify-end">
+          <div className="mt-5 lg:mt-7 mr-8 lg:mr-6">
+            <Link
+              href={"#"}
+              className="w-[142px] h-8 next-button rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"
+            >
+              Battle
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );

@@ -364,3 +364,18 @@ iframe.iframe.landscape {
   background: linear-gradient(360deg, #2f273f 0%, #7a66a5 100%);
   backdrop-filter: blur(16.700000762939453px);
 }
+.wager-card {
+  backdrop-filter: blur(43.543540954589844px);
+}
+.wager-card-head-bg {
+  backdrop-filter: blur(16.700000762939453px);
+}
+.entry-part {
+  background: linear-gradient(
+    266.82deg,
+    rgba(196, 208, 48, 0) -10.04%,
+    rgba(196, 208, 48, 0.117) 44.21%,
+    rgba(196, 208, 48, 0) 99.56%
+  );
+  backdrop-filter: blur(23.317340850830078px);
+}
