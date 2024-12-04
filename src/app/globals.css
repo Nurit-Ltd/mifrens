@@ -115,8 +115,21 @@ iframe.iframe.landscape {
       rgba(196, 208, 48, 0.25) 3.85%,
       rgba(196, 208, 48, 0) 100%
     );
+}
+.active-bg-tab-com {
+  background: linear-gradient(
+      0deg,
+      rgba(41, 53, 87, 0.2),
+      rgba(41, 53, 87, 0.2)
+    ),
+    linear-gradient(
+      265.23deg,
+      rgba(196, 208, 48, 0.25) 3.85%,
+      rgba(196, 208, 48, 0) 100%
+    );
   backdrop-filter: blur(16.700000762939453px);
 }
+
 .level-next {
   box-shadow: 0px 0px 9.9px 0px #b5c02ca3;
 }
@@ -186,6 +199,15 @@ iframe.iframe.landscape {
     rgba(255, 255, 255, 0.2) 10.17%,
     rgba(255, 255, 255, 0) 40.66%,
     #c9d15e 67.15%
+  );
+}
+
+.tab-active-main-com {
+  background: linear-gradient(
+    111.93deg,
+    #c9d15e 10.34%,
+    rgba(201, 209, 94, 0) 50.73%,
+    #c9d15e 85.83%
   );
 }
 .info-main {
@@ -378,4 +400,15 @@ iframe.iframe.landscape {
     rgba(196, 208, 48, 0) 99.56%
   );
   backdrop-filter: blur(23.317340850830078px);
+}
+.backdrop-blur {
+  backdrop-filter: blur(16.700000762939453px);
+}
+
+.referrals-link {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 11, 17, 0.2) 0%,
+    rgba(63, 78, 119, 0.074) 100%
+  ) !important;
 }

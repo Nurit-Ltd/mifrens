@@ -67,14 +67,15 @@ const Homepage = () => {
             </div>
           </Link>
         </div>
-        <div className="absolute top-[49.67px] left-0 z-20">
+        <div className="absolute top-[49.67px] left-0 z-10">
           <Image src={splashScreen} alt="splashScreen" />
         </div>
         <div className="absolute top-[0px] bottom-0 left-[0px] z-10">
           <Image src={blurLayer} alt="blurLayer" />
         </div>
         {/* all details button */}
-        <div className="absolute right-2 top-[23%] lg:right-8 lg:top-[113px] scale-[80%] lg:scale-100">
+        {/* className="absolute right-2 top-[23%] lg:right-8 lg:top-[113px] scale-[80%] lg:scale-100" */}
+        <div className="absolute top-[23%] lg:top-[113px] right-6 lg:right-8 z-30">
           <AllDetailsButton />
         </div>
 

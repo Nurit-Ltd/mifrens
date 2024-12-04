@@ -15,7 +15,7 @@ const WagerPage = () => {
         <div className="flex items-center justify-end">
           <div className="mt-5 lg:mt-7 mr-8 lg:mr-6">
             <Link
-              href={"#"}
+              href={"./searching-opponent"}
               className="w-[142px] h-8 next-button rounded flex items-center justify-center font-semibold text-darkBlue relative z-20"
             >
               Battle

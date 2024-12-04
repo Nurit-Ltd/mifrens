@@ -11,6 +11,7 @@ import Tournaments from "../../../../assets/home/tournaments.svg";
 const AllDetailsButton = () => {
   return (
     <div className="w-[334px] h-[206px] space-y-2.5">
+      {/* battle button */}
       <Link
         href={"./battle-modes"}
         className="w-[334px] h-[70px] bg-[url('/battle-now.svg')] pl-[14px] py-[14px] border border-white/[30%] flex items-center gap-2.5 rounded z-30 relative"
@@ -27,11 +28,7 @@ const AllDetailsButton = () => {
             id="trop"
             className="absolute top-1/2 left-0 right-0 -translate-y-1/2 z-20"
           >
-            <Image
-              src={nife}
-              alt="nife"
-              className="w-[40px] h-[40px]"
-            />
+            <Image src={nife} alt="nife" className="w-[40px] h-[40px]" />
           </div>
         </div>
 
@@ -44,8 +41,12 @@ const AllDetailsButton = () => {
           </h5>
         </div>
       </Link>
+      {/* tournaments button */}
       <div className="w-[334px] h-[70px] match-detail rounded relative z-30">
-        <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] py-[14px] flex items-center gap-2.5">
+        <Link
+          href={"#"}
+          className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[333px] overflow-hidden h-[69px] bg-[#102237] match-detail-inner rounded z-30 pl-[14px] py-[14px] flex items-center gap-2.5"
+        >
           <div
             id="main-border"
             className="w-[42px] h-[60px] flex justify-center items-center relative"
@@ -77,45 +78,45 @@ const AllDetailsButton = () => {
               Enter the tournament lobby
             </h5>
           </div>
-        </button>
+        </Link>
       </div>
       <div className="flex items-center gap-2.5">
-        <div className="w-[104.67px] h-[46px] match-detail rounded relative z-30">
+        {/* shop button */}
+        <Link
+          href={"./shop"}
+          className="w-[104.67px] h-[46px] match-detail rounded relative z-30"
+        >
           <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
-            <Image
-              src={shop}
-              alt="shop"
-            />
+            <Image src={shop} alt="shop" />
             <h5 className="text-[10px] text-white text-center tracking-[-1%]">
               Shop
             </h5>
           </button>
-        </div>
+        </Link>
+        {/* leaderboard button */}
         <Link
           href="/leaderboard"
           className="w-[104.67px] h-[46px] match-detail rounded relative z-30 block"
         >
           <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-1 items-center justify-center">
-            <Image
-              src={Leaderboard}
-              alt="Leaderboard"
-            />
+            <Image src={Leaderboard} alt="Leaderboard" />
             <h5 className="text-[10px] text-white text-center tracking-[-1%]">
               Leaderboard
             </h5>
           </button>
         </Link>
-        <div className="w-[104.67px] h-[46px] match-detail rounded relative z-30">
+        {/* Community button */}
+        <Link
+          href={"./community"}
+          className="w-[104.67px] h-[46px] match-detail rounded relative z-30"
+        >
           <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-[2px] items-center justify-center">
-            <Image
-              src={Community}
-              alt="Community"
-            />
+            <Image src={Community} alt="Community" />
             <h5 className="text-[10px] text-white text-center tracking-[-1%]">
               Community
             </h5>
           </button>
-        </div>
+        </Link>
       </div>
     </div>
   );
