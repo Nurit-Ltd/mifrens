@@ -417,3 +417,7 @@ iframe.iframe.landscape {
   background: linear-gradient(180deg, #3a3939 0%, #323232 50%);
   box-shadow: 0px 1px 0px 0px #5e5e5e inset;
 }
+.Challenge-button {
+  background: linear-gradient(180deg, #3a3939 0%, #323232 50%);
+  box-shadow: 0px 1px 0px 0px #5e5e5e inset;
+}
