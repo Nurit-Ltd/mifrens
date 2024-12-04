@@ -107,7 +107,7 @@ const AllDetailsButton = () => {
         </Link>
         {/* Community button */}
         <Link
-          href={"#"}
+          href={"./community"}
           className="w-[104.67px] h-[46px] match-detail rounded relative z-30"
         >
           <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[103.67px] h-[45px] overflow-hidden bg-[#102237] match-detail-inner rounded z-30 flex flex-col gap-[2px] items-center justify-center">
