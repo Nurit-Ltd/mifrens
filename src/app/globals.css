@@ -379,3 +379,6 @@ iframe.iframe.landscape {
   );
   backdrop-filter: blur(23.317340850830078px);
 }
+.backdrop-blur {
+  backdrop-filter: blur(16.700000762939453px);
+}
