@@ -1,6 +1,8 @@
 import Image from "next/image";
 import sectionIcon from "../../../../assets/home/section-home.svg";
 import character from "../../../../assets/searching-opp/character.png";
+import coinF from "../../../../assets/searching-opp/F_Coin.png";
+import starIcon from "../../../../assets/searching-opp/star-icon.png";
 
 const CharacterPart = () => {
   return (
@@ -37,6 +39,34 @@ const CharacterPart = () => {
               </div>
             </div>
           </div>
+        </div>
+      </div>
+      <div className="mt-[17px] space-y-1">
+        <div className="px-2 py-1 flex items-center gap-2 bg-[#24345F]/[28%] rounded backdrop-blur">
+          <div className="w-[15px] h-[15px]">
+            <Image src={starIcon} alt="starIcon" />
+          </div>
+          <div>
+            <h4 className="text-sm leading-[21px] tracking-[-1%] text-white">
+              Johnny
+            </h4>
+            <div className="flex items-center gap-[3px]">
+              <p className="text-[10px] leading-[15px] tracking-[-1%] text-white/[50%] uppercase">
+                RANK
+              </p>
+              <p className="text-[10px] leading-[15px] tracking-[-1%] text-[#C9D15E] uppercase">
+                1
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="px-2 py-1 flex items-center justify-center gap-1 bg-[#18233F] rounded">
+          <div className="w-[14px] h-[14px]">
+            <Image src={coinF} alt="coinF" />
+          </div>
+          <p className="text-sm leading-[21px] tracking-[-1%] text-white/[80%]">
+            5,000
+          </p>
         </div>
       </div>
     </div>
