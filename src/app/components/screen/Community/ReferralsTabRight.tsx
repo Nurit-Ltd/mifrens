@@ -4,7 +4,7 @@ import bottomLine from "../../../../assets/community/bottom-line.svg";
 
 const ReferralsTabRight = () => {
   return (
-    <div className="w-[533px] h-full px-2 py-2.5 rounded bg-[#293557]/[20%] border-[.5px] border-white/[10%] backdrop-blur space-y-1">
+    <div className="w-[533px] h-[243px] lg:h-full px-2 py-2.5 rounded bg-[#293557]/[20%] border-[.5px] border-white/[10%] backdrop-blur space-y-1">
       {referralsData.map((referral) => (
         <div
           key={referral.id}

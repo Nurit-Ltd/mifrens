@@ -19,7 +19,7 @@ const CommunityPage = () => {
         <CommonNav navTitle="COMMUNITY" backLink="/home" />
         <div className="w-full px-8 lg:px-6">
           {/* Tab Buttons */}
-          <div className="mt-2 w-full h-8 px-2 py-1 rounded bg-[#182435] backdrop-blur flex gap-2.5">
+          <div className="mt-1 lg:mt-2 w-full h-8 px-2 py-1 rounded bg-[#182435] backdrop-blur flex gap-2.5">
             {tabs.map((tab) => (
               <div
                 key={tab.label}
