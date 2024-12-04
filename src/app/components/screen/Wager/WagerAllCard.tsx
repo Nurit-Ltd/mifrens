@@ -8,8 +8,13 @@ import dollarBig from "../../../../assets/wager/dollar-icon-big.png";
 
 const WagerAllCardSlider = () => {
   return (
-    <div className="mt-3 lg:mt-5 ml-6">
-      <Swiper spaceBetween={17} slidesPerView={3.9} loop={true}>
+    <div className="mt-3 lg:mt-5">
+      <Swiper
+        spaceBetween={17}
+        slidesPerView={3.9}
+        loop={true}
+        style={{ paddingLeft: "24px" }}
+      >
         {wagerCardData.map((card, index) => (
           <SwiperSlide key={index}>
             <div className="h-[215px] rounded-[8.38px] bg-[#0D1331]/[50%] border-[1.43px] border-white/[15%] hover:border-[#C9D15E] duration-200 wager-card cursor-pointer">
