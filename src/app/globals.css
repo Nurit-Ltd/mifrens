@@ -405,4 +405,10 @@ iframe.iframe.landscape {
   backdrop-filter: blur(16.700000762939453px);
 }
 
-/* loader spinner */
+.referrals-link {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 11, 17, 0.2) 0%,
+    rgba(63, 78, 119, 0.074) 100%
+  ) !important;
+}
