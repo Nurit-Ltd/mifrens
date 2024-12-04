@@ -6,7 +6,7 @@ import starIcon from "../../../../assets/searching-opp/star-icon.png";
 
 const CharacterPart = () => {
   return (
-    <div className="pt-[60px] px-8 pb-10">
+    <div className="pt-8 lg:pt-[60px] px-8 pb-10">
       <div className="w-[174px] h-[181px] rounded border-[.5px] border-white/[12%] bg-[#293557]/[20%] backdrop-blur overflow-hidden relative z-20 flex items-center justify-center">
         <div className="w-[149px]">
           <Image src={character} alt="character" />
@@ -42,7 +42,7 @@ const CharacterPart = () => {
         </div>
       </div>
       <div className="mt-[17px] space-y-1">
-        <div className="px-2 py-1 flex items-center gap-2 bg-[#24345F]/[28%] rounded backdrop-blur">
+        <div className="px-2 py-1 flex items-center gap-2 bg-[#24345F]/[28%] rounded backdrop-blur relative z-20">
           <div className="w-[15px] h-[15px]">
             <Image src={starIcon} alt="starIcon" />
           </div>
@@ -60,7 +60,7 @@ const CharacterPart = () => {
             </div>
           </div>
         </div>
-        <div className="px-2 py-1 flex items-center justify-center gap-1 bg-[#18233F] rounded">
+        <div className="px-2 py-1 flex items-center justify-center gap-1 bg-[#18233F] rounded relative z-20">
           <div className="w-[14px] h-[14px]">
             <Image src={coinF} alt="coinF" />
           </div>
