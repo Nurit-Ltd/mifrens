@@ -5,14 +5,14 @@ import coin from "../../../../assets/shop/coinRef.png";
 
 const NFTSTabs: React.FC = () => {
   return (
-    <div className="w-[656px] rounded border-[.5px] border-white/[10%] bg-[#293557]/[20%] backdrop-blur px-4 pt-4 grid grid-cols-4 gap-4">
+    <div className="w-[590px] lg:w-[656px] rounded border-[.5px] border-white/[10%] bg-[#293557]/[20%] backdrop-blur px-3 lg:px-4 pt-3 lg:pt-4 grid grid-cols-4 gap-3 lg:gap-4">
       {shopCardData.map((item: ShopCardItem) => (
         <div
           key={item.id}
-          className="h-[173px] border-[.5px] border-white/[12%] bg-[#293557]/[20%] rounded backdrop-blur"
+          className="h-[163px] lg:h-[173px] border-[.5px] border-white/[12%] bg-[#293557]/[20%] rounded backdrop-blur"
         >
           {/* Image Section */}
-          <div className="w-full h-[141.43px] pt-[0.57px] pl-[0.57px] relative">
+          <div className="w-full h-[131.43px] lg:h-[141.43px] pt-[0.57px] pl-[0.57px] relative">
             <Image
               src={item.img}
               alt={`Shop item ${item.id}`}
