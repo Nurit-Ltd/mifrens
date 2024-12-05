@@ -24,15 +24,17 @@ const ShopPage = () => {
               <div
                 key={tab.label}
                 onClick={() => setActiveTab(tab.label)}
-                className={`w-[100px] h-[24px] rounded-sm relative ${
+                className={`w-[93px] h-[29px] rounded-sm relative ${
                   activeTab === tab.label
-                    ? "tab-active-main text-[#C9D15E]"
-                    : "tab-normal-main text-white"
+                    ? "tab-active-main"
+                    : "tab-normal-main"
                 }`}
               >
                 <div
-                  className={`w-[99px] h-[23px] rounded-sm absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex items-center pl-2 gap-1 font-medium text-xs uppercase cursor-pointer z-20 ${
-                    activeTab === tab.label ? "active-bg-tab" : "bg-[#202c46]"
+                  className={`w-[92px] h-[28px] rounded-sm absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex items-center pl-2 gap-1 font-medium text-xs uppercase cursor-pointer z-20 ${
+                    activeTab === tab.label
+                      ? "active-bg-tab text-[#C9D15E]"
+                      : "bg-[#202c46] text-white"
                   }`}
                 >
                   {tab.label}
