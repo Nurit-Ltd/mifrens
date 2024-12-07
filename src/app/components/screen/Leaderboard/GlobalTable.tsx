@@ -46,7 +46,7 @@ const GlobalTable: React.FC = () => {
   }, []);
 
   return (
-    <div className="my-2 h-[262px]  overflow-y-scroll">
+    <div className="my-2 h-[262px]  overflow-y-scroll custom-scrollbar">
       <div className="relative p-[0.5px] rounded bg-gradient-to-tr from-[#FFFFFF4D] via-[#FFFFFF00] to-[#FFFFFF4D]">
         <div className="bg-[#090b11] py-2.5 px-2 rounded space-y-1.5 pb-10">
           {all.map((item, index) => (
