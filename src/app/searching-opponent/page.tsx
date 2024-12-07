@@ -20,7 +20,7 @@ const SearchingOpponentPage = () => {
             VS
           </h2>
         </div>
-        <div className="absolute top-[120px] lg:top-[146px] left-[561px]">
+        <div className="absolute top-[124px] lg:top-[146px] left-[561px]">
           <div className="w-[148px] flex flex-col items-center gap-[21px]">
             <SearchingLoad />
             <p className="text-xs text-white/[70%]">Searching for Opponent</p>

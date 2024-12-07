@@ -7,7 +7,7 @@ const BattleAllCard = () => {
   return (
     <div className="pt-8 lg:pt-[50px] px-8 lg:px-6">
       <div className="grid grid-cols-3 gap-4">
-        <div className="p-1.5 h-[192px] rounded-lg space-y-1 battle-single-card-1 group">
+        <div className="p-1.5 h-[192px] rounded-lg space-y-1 battle-single-card-1 group cursor-pointer">
           <div className="w-full h-[127px]">
             <Image
               src={cardPic1}
@@ -24,7 +24,7 @@ const BattleAllCard = () => {
             </p>
           </div>
         </div>
-        <div className="p-1.5 h-[192px] rounded-lg space-y-1 battle-single-card-2 group">
+        <div className="p-1.5 h-[192px] rounded-lg space-y-1 battle-single-card-2 group cursor-pointer">
           <div className="w-full h-[127px]">
             <Image
               src={cardPic2}
@@ -41,7 +41,7 @@ const BattleAllCard = () => {
             </p>
           </div>
         </div>
-        <div className="p-1.5 h-[192px] rounded-lg space-y-1 battle-single-card-3 group">
+        <div className="p-1.5 h-[192px] rounded-lg space-y-1 battle-single-card-3 group cursor-pointer">
           <div className="w-full h-[127px]">
             <Image
               src={cardPic3}
