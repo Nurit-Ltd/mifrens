@@ -3,7 +3,7 @@ const SearchingLoad = () => {
     <div role="status">
       <svg
         aria-hidden="true"
-        className="inline w-12 h-12 text-gray-200 animate-spin"
+        className="inline w-12 h-12  text-[#EFEFEF] animate-spin"
         viewBox="0 0 100 101"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
