@@ -15,7 +15,7 @@ const SocialTaskTabs = () => {
   };
 
   return (
-    <div className="mt-[9px] w-full h-[286px] p-2.5 rounded border-[.5px] border-white/[15%] bg-[#293557]/[5%] backdrop-blur space-y-2 lg:space-y-2.5">
+    <div className="mt-[9px] w-full h-[286px] p-2.5 rounded border-[.5px] border-white/[15%] bg-[#293557]/[5%] backdrop-blur space-y-2 lg:space-y-2.5 overflow-y-scroll custom-scrollbar">
       {taskList.map((task) => (
         <div
           key={task.id}
