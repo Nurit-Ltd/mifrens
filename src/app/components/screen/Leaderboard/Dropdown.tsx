@@ -18,10 +18,10 @@ const Dropdown: React.FC<DropdownProps> = ({ items, onSelect }) => {
   };
 
   return (
-    <div className="relative w-[71px]">
+    <div className="relative">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-[71px] h-[26px] bg-[#293557]/[50%]  border-[.5px] backdrop-blur border-white/[20%] rounded-[2px] text-[10px] font-medium tracking-[-1%] text-white focus:outline-none focus:border-[#C9D15E] focus:border-opacity-40  flex items-center uppercase justify-center gap-1"
+        className="h-[26px] px-2 bg-[#293557]/[50%]  border-[.5px] backdrop-blur border-white/[20%] rounded-[2px] text-[10px] font-medium tracking-[-1%] text-white focus:outline-none focus:border-[#C9D15E] focus:border-opacity-40  flex items-center uppercase justify-center gap-1"
       >
         {selectedItem}
         <Image src={downIcon} alt="downIcon" />
