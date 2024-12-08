@@ -1,4 +1,6 @@
+import Image from "next/image";
 import { useState } from "react";
+import downIcon from "../../../../assets/leaderboard/arrow_drop_down.svg";
 
 type DropdownProps = {
   items: string[];
@@ -19,18 +21,18 @@ const Dropdown: React.FC<DropdownProps> = ({ items, onSelect }) => {
     <div className="relative w-[71px]">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-[71px] h-[26px] bg-[#293557]/[50%]  border-[.5px] border-white/[20%] rounded-[2px] text-[10px] font-medium tracking-[-1%] text-white focus:outline-none focus:ring focus:ring-blue-300 flex items-center uppercase justify-center gap-1"
+        className="w-[71px] h-[26px] bg-[#293557]/[50%]  border-[.5px] backdrop-blur border-white/[20%] rounded-[2px] text-[10px] font-medium tracking-[-1%] text-white focus:outline-none focus:border-[#C9D15E] focus:border-opacity-40  flex items-center uppercase justify-center gap-1"
       >
         {selectedItem}
-        <span>▼</span>
+        <Image src={downIcon} alt="downIcon" />
       </button>
       {isOpen && (
-        <ul className="absolute  left-[-53px] w-[124px] mt-1 z-50 bg-[#1A2133] border rounded shadow-lg">
+        <ul className="absolute  left-[-53px] w-[124px] p-[2px] mt-1 z-50 bg-[#1A2133] border-[.5px] border-white/[5%] rounded menu-for-button space-y-[2px]">
           {items.map((item, index) => (
             <li
               key={index}
               onClick={() => handleSelect(item)}
-              className="px-4 py-2 hover:bg-blue-100 cursor-pointer"
+              className="h-[31px] p-2 bg-[#293557]/[20%] backdrop-blur rounded-sm uppercase cursor-pointer text-[10px] font-medium tracking-[-1%] text-white hover:bg-[#293557]/[30%]"
             >
               {item}
             </li>

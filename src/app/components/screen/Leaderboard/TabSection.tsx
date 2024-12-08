@@ -47,7 +47,7 @@ const TabSection = () => {
       </div>
       {isPointButtonVisible && (
         <Dropdown
-          items={["Points", "Wins", "Losses", "Win-Ratio"]}
+          items={["Points", "Wins", "Losses", "WIN/L RATIO"]}
           onSelect={handleSelection}
         />
       )}
