@@ -68,4 +68,44 @@ export const shopCardData: ShopCardItem[] = [
     img: shopPic,
     point: "1,000",
   },
+  {
+    id: 13,
+    img: shopPic,
+    point: "1,000",
+  },
+  {
+    id: 14,
+    img: shopPic,
+    point: "1,000",
+  },
+  {
+    id: 15,
+    img: shopPic,
+    point: "1,000",
+  },
+  {
+    id: 16,
+    img: shopPic,
+    point: "1,000",
+  },
+  {
+    id: 17,
+    img: shopPic,
+    point: "1,000",
+  },
+  {
+    id: 18,
+    img: shopPic,
+    point: "1,000",
+  },
+  {
+    id: 19,
+    img: shopPic,
+    point: "1,000",
+  },
+  {
+    id: 20,
+    img: shopPic,
+    point: "1,000",
+  },
 ];
