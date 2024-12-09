@@ -56,7 +56,7 @@ const EthTable: React.FC = () => {
           return (
             <div
               key={index}
-              className={`py-1.5 px-2 flex rounded items-center justify-between gap-2.5 w-full backdrop-blur border-[0.5px] ${
+              className={`py-1.5 px-2 flex rounded items-center justify-between gap-2.5 w-full backdrop-blur border-[0.5px] h-11 ${
                 isLastItem
                   ? "bg-[#222d42] border-[#C9D15E]/[40%] sticky bottom-0"
                   : "bg-[#293557]/[20%] border-white/[5%]"
