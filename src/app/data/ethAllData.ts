@@ -2,17 +2,17 @@ import ethBig1 from "../../assets/character-select/eth/eth-big-1.png";
 import ethGun1 from "../../assets/character-select/eth/eth-gun-1.png";
 import ethSm1 from "../../assets/character-select/eth/eth-sm-1.png";
 
-import ethBig2 from "../../assets/character-select/eth/eth-big-2.svg";
+import ethBig2 from "../../assets/character-select/eth/eth-big-2.png";
 import ethGun2 from "../../assets/character-select/eth/eth-gun-2.svg";
-import ethSm2 from "../../assets/character-select/eth/eth-sm-2.svg";
+import ethSm2 from "../../assets/character-select/eth/eth-sm-2.png";
 
-import ethBig3 from "../../assets/character-select/eth/eth-big-3.svg";
+import ethBig3 from "../../assets/character-select/eth/eth-big-3.png";
 import ethGun3 from "../../assets/character-select/eth/eth-gun-3.svg";
-import ethSm3 from "../../assets/character-select/eth/eth-sm-3.svg";
+import ethSm3 from "../../assets/character-select/eth/eth-sm-3.png";
 
-import ethBig4 from "../../assets/character-select/eth/eth-big-4.svg";
+import ethBig4 from "../../assets/character-select/eth/eth-big-4.png";
 import ethGun4 from "../../assets/character-select/eth/eth-gun-4.svg";
-import ethSm4 from "../../assets/character-select/eth/eth-sm-4.svg";
+import ethSm4 from "../../assets/character-select/eth/eth-sm-4.png";
 
 export const ethCharacters = [
   {
