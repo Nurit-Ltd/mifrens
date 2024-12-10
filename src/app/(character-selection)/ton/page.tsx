@@ -6,6 +6,7 @@ const TonPage = () => {
     <CharacterSelectionTemplate
       characters={tonCharacters}
       initialSelectedCharacter={tonCharacters[0]?.id}
+      nextRoute="./home"
     />
   );
 };

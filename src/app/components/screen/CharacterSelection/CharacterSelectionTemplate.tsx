@@ -39,6 +39,7 @@ interface CharacterSelectionTemplateProps {
 const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
   characters,
   initialSelectedCharacter,
+  nextRoute = "./home", // Default to "./home" if no nextRoute is provided
 }) => {
   const [selectedCharacter, setSelectedCharacter] = useState<
     string | undefined
@@ -51,7 +52,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
 
   const handleConfirm = () => {
     // Navigate to the next route
-    window.location.href = "./home";
+    window.location.href = nextRoute;
   };
 
   return (
@@ -160,6 +161,7 @@ const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
           </button>
         </div>
       </div>
+
       {isModalOpen && (
         <ConfirmationModal
           isOpen={isModalOpen}
