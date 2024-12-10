@@ -2,9 +2,9 @@ import ethBig1 from "../../assets/character-select/eth/eth-big-1.png";
 import ethGun1 from "../../assets/character-select/eth/eth-gun-1.png";
 import ethSm1 from "../../assets/character-select/eth/eth-sm-1.png";
 
-import ethBig2 from "../../assets/character-select/eth/eth-big-2.png";
-import ethGun2 from "../../assets/character-select/eth/eth-gun-2.svg";
-import ethSm2 from "../../assets/character-select/eth/eth-sm-2.png";
+// import ethBig2 from "../../assets/character-select/eth/eth-big-2.png";
+// import ethGun2 from "../../assets/character-select/eth/eth-gun-2.svg";
+// import ethSm2 from "../../assets/character-select/eth/eth-sm-2.png";
 
 import ethBig3 from "../../assets/character-select/eth/eth-big-3.png";
 import ethGun3 from "../../assets/character-select/eth/eth-gun-3.svg";
@@ -27,18 +27,18 @@ export const ethCharacters = [
       image: ethGun1,
     },
   },
-  {
-    id: "characterTwo",
-    name: "SHIB",
-    image: ethBig2,
-    smImage: ethSm2,
-    info: "Delivers a flurry of powerful punches",
-    traits: ["Loyal", "Steadfast"],
-    weapon: {
-      name: "DIAMOND CLAWS",
-      image: ethGun2,
-    },
-  },
+  // {
+  //   id: "characterTwo",
+  //   name: "SHIB",
+  //   image: ethBig2,
+  //   smImage: ethSm2,
+  //   info: "Delivers a flurry of powerful punches",
+  //   traits: ["Loyal", "Steadfast"],
+  //   weapon: {
+  //     name: "DIAMOND CLAWS",
+  //     image: ethGun2,
+  //   },
+  // },
   {
     id: "characterThree",
     name: "FLOKI",
