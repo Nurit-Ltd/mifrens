@@ -16,6 +16,7 @@ const DailyClaims = () => {
     boxShadow: "none",
   });
   const [textColor, setTextColor] = useState<string>("text-[#C5C9D1]");
+  const [claimCount, setClaimCount] = useState<number>(0);
 
   const updateTime = (secondsLeft: number) => {
     const hours = Math.floor(secondsLeft / 3600);
@@ -50,7 +51,20 @@ const DailyClaims = () => {
     }, 50);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [claimCount]);
+
+  const handleClaimClick = () => {
+    if (buttonText === "Claim Rewards" && claimCount < 4) {
+      setClaimCount((prev) => prev + 1);
+      setProgress(0);
+      setButtonText("6:00:00");
+      setButtonStyle({
+        background: "#4B5111",
+        boxShadow: "none",
+      });
+      setTextColor("text-[#C5C9D1]");
+    }
+  };
 
   return (
     <div className="w-[231px] h-[106px] daily-claim-bg rounded relative">
@@ -61,7 +75,7 @@ const DailyClaims = () => {
               Daily Claims
             </h4>
             <h4 className="text-[10px] tracking-[-1%] text-[#C5C9D1]">
-              0/<span className="text-[#b8c42d]">4</span>
+              {claimCount}/<span className="text-[#b8c42d]">4</span>
             </h4>
           </div>
           <div>
@@ -87,6 +101,7 @@ const DailyClaims = () => {
           </div>
         </div>
         <button
+          onClick={handleClaimClick}
           className="mt-[11px] w-[213px] h-[28px] p-2.5 rounded flex items-center justify-center"
           style={buttonStyle}
         >
