@@ -1,11 +1,14 @@
 import Image from "next/image";
 import sectionIcon from "../../../../assets/home/section-home.svg";
+import demoCartoon from "../../../../assets/shop/demo-cartoon.png";
 
 const SpecialTabs = () => {
   return (
     <div className="w-[590px] lg:w-[656px] h-[250px] lg:h-[288px] rounded border-[.5px] border-white/[10%] bg-[#293557]/[20%] backdrop-blur pt-[15px] pl-3 pr-[14px]">
       <div className="w-full h-[136px] rounded border-[.5px] border-white/[3%] bg-[#293557]/[20%] backdrop-blur flex items-center gap-1">
-        <div className="ml-2 w-[133px] h-full border"></div>
+        <div className="ml-2 w-[111.64px] h-[136px]">
+          <Image src={demoCartoon} alt="demoCartoon" />
+        </div>
         <div className="px-2 flex items-center gap-3 lg:gap-[23px] rounded">
           <div className="space-y-[2px]">
             <h4 className="text-sm font-medium text-white">Daily Claim Bot</h4>
