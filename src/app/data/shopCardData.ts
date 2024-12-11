@@ -1,5 +1,5 @@
 import { StaticImageData } from "next/image";
-import shopPic from "../../assets/shop/cartoon-pic.jpg";
+import shopPic from "../../assets/shop/nfts-cha.png";
 
 export interface ShopCardItem {
   id: number;
