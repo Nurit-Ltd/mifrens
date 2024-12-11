@@ -3,7 +3,7 @@ import Link from "next/link";
 import blurLayer from "../../assets/home/blur-layer.svg";
 import buttonShapes from "../../assets/home/button-shape.svg";
 import characterBig from "../../assets/home/sol/sol-big-3.png";
-import sectionIcon from "../../assets/home/sol/sol-logo.png";
+import sectionIcon from "../../assets/home/sol/sol-logo.svg";
 import splashScreen from "../../assets/home/splash-screen.svg";
 import AllDetailsButton from "../components/screen/Home/AllDetailsButton";
 import DailyClaims from "../components/screen/Home/DailyClaims";

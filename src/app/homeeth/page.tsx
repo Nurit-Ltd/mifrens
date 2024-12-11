@@ -3,7 +3,7 @@ import Link from "next/link";
 import blurLayer from "../../assets/home/blur-layer.svg";
 import buttonShapes from "../../assets/home/button-shape.svg";
 import characterBig from "../../assets/home/eth/eth-big-1.png";
-import sectionIcon from "../../assets/home/eth/eth-logo.png";
+import sectionIcon from "../../assets/home/eth/eth-logo.svg";
 import splashScreen from "../../assets/home/splash-screen.svg";
 import AllDetailsButton from "../components/screen/Home/AllDetailsButton";
 import DailyClaims from "../components/screen/Home/DailyClaims";
@@ -15,7 +15,7 @@ const HomeETHPage = () => {
       <div className="w-screen lg:w-[812px] h-screen lg:h-[375px] bg-[url('/home-bg-forest.svg')] bg-[#081626] text-white relative overflow-hidden">
         <HomeNav />
         {/* character image */}
-        <div className=" absolute top-0 left-[138px] pointer-events-none z-40">
+        <div className="absolute top-0 left-[138px] pointer-events-none z-40">
           <div className="w-[234px] lg:h-[375px]">
             <Image
               width={234}
@@ -30,7 +30,7 @@ const HomeETHPage = () => {
         <div className="absolute top-[75px] left-[2.5rem] lg:left-[34.67px]  from-categories rounded z-30">
           <div className="w-[196px] h-[52px] relative z-20">
             <div className="bg-[#051F45] absolute w-[52px] h-[23px] bottom-[14.5px] left-[-14.5px] -rotate-90 rounded-tl rounded-tr">
-              <div className="w-[52px] h-[23px] flex items-center justify-center gap-1">
+              <div className="w-[52px] h-[23px] flex items-center justify-center gap-1 relative z-30">
                 <div className="w-[15px] h-[15px]">
                   <Image
                     src={sectionIcon}
