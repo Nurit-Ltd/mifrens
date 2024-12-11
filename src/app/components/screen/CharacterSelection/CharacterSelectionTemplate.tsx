@@ -39,7 +39,7 @@ interface CharacterSelectionTemplateProps {
 const CharacterSelectionTemplate: React.FC<CharacterSelectionTemplateProps> = ({
   characters,
   initialSelectedCharacter,
-  nextRoute = "./home", // Default to "./home" if no nextRoute is provided
+  nextRoute = "./home",
 }) => {
   const [selectedCharacter, setSelectedCharacter] = useState<
     string | undefined

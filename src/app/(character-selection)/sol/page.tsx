@@ -5,7 +5,7 @@ const SolPage = () => {
   return (
     <CharacterSelectionTemplate
       characters={solCharacters}
-      initialSelectedCharacter={solCharacters[0]?.id}
+      initialSelectedCharacter={solCharacters[2]?.id}
       nextRoute="./homesol"
     />
   );
