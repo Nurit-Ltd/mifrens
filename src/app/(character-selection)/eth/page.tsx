@@ -6,6 +6,7 @@ const EthPage = () => {
     <CharacterSelectionTemplate
       characters={ethCharacters}
       initialSelectedCharacter={ethCharacters[0]?.id}
+      nextRoute="./homeeth"
     />
   );
 };

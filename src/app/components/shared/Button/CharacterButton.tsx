@@ -31,12 +31,12 @@ const CharacterButton = ({
 
   return (
     <div
-      onClick={() => onClick(character.id)}
+      onClick={() => !isSelected && onClick(character.id)}
       className={`w-[57.11px] h-[54px] bg-[#0D1331]/[50%] rounded-[4.91px] flex items-center justify-center relative cursor-pointer ${
         isSelected
           ? "border-[1.35px] active-sm-character border-[#C9D15E]"
           : "border-[.68px] border-white/[12%]"
-      }`}
+      } ${!isSelected ? "opacity-50 pointer-events-none" : ""}`}
     >
       <div
         className={`w-[53.56px] h-[50px] border-[.27px] rounded-[2.7px] border-opacity-20 relative z-30 ${
