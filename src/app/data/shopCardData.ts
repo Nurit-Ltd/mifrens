@@ -10,7 +10,7 @@ export interface ShopCardItem {
 export const shopCardData: ShopCardItem[] = [
   {
     id: 1,
-    img: shopProfile,
+    img: shopProfile, //shop pic changed
     point: "1,000",
   },
   {
