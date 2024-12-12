@@ -6,6 +6,7 @@ const SpecialTabs = () => {
   return (
     <div className="w-[590px] lg:w-[656px] h-[250px] lg:h-[288px] rounded border-[.5px] border-white/[10%] bg-[#293557]/[20%] backdrop-blur pt-[15px] pl-3 pr-[14px]">
       <div className="w-full h-[136px] rounded border-[.5px] border-white/[3%] bg-[#293557]/[20%] backdrop-blur flex items-center gap-1">
+        {/* demo pic changed */}
         <div className="ml-2 w-[111.64px] h-[136px]">
           <Image src={spDemo} alt="spDemo" />
         </div>
